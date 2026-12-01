@@ -298,9 +298,9 @@ const PICKUP_SCHEDULE = [
 // 🎪 遊戲內活動排程表
 const EVENT_SCHEDULE = [
     {
-        start: "2026-11-05T17:00:00+09:00",
-        end: "2026-11-19T10:59:59+09:00",
-        eventId: "Theme026" 
+        start: "2026-12-03T17:00:00+09:00",
+        end: "2026-12-17T10:59:59+09:00",
+        eventId: "Theme028" 
     },
 	{
         start: "2026-11-19T17:00:00+09:00",
