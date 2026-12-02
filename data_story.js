@@ -171,7 +171,7 @@ const STORY_DATA = {
         {
             id: "event_032",
             chapterNumber: "032",
-            name: "有罪！英雄審判日",
+            name: "有罪！英雄審判日！",
             episodes: [
                 { epNumber: "第0節", title: "官方PV", youtubeId: "Vg2UGAHjQ9s" }
             ]
