@@ -2723,9 +2723,9 @@
      "Lion": {
         "asideIcon": "",
         "totalName": {
-            "zh": "",
-            "ja": "",
-            "en": ""
+            "zh": "獅子訊號",
+            "ja": "ライオンシグナル",
+            "en": "Lion Signal"
         },
         "stars": {
             "1": {
