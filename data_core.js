@@ -1764,6 +1764,7 @@ const INITIAL_DATA = [
         "race": "獸人",
         "position": "前排",
         "job": "肉盾",
+        "pathVersion": "V2",
         "releaseDate": "2026-12-03T17:00:00+09:00"
     }
 ];
