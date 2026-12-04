@@ -2288,6 +2288,14 @@ const FOOD_MAP = {
             "UFC炸蔬菜"
         ]
     },
+    "Lion": {
+        "super": "烤海賊漫畫肉",
+        "special": [
+            "烤漫畫肉",
+            "蜂蜜大蒜鮭魚",
+            "皇家蜂蜜大蒜鮭魚"
+        ]
+    },
     "MaestroMK2": {
         "super": "石榴甜茶",
         "special": [
@@ -3001,6 +3009,11 @@ const REWARD_MAP = {
         "睡眠眼罩",
         "細膩的鐵粉",
         "家禽肉"
+    ],
+    "Lion": [
+        "眨眼墨水",
+        "黏膩的黏土",
+        "濕潤的紙漿"
     ]
 };
 
@@ -3046,6 +3059,7 @@ const WORK_URL = {
     "Leets": "https://youtu.be/5FtyGwPgt1Q",
     "Lethe": "https://youtu.be/wOzPL--fJCY",
     "Levi": "https://youtu.be/79nJ7h2hnc0",
+    "Lion": "",
     "MaestroMK2": "https://youtu.be/IDJxotfwcx8",
     "Mago": "https://youtu.be/S8HF0T-C8gc",
     "Marie": "https://youtu.be/WhHGJSMyc1c",
@@ -3074,7 +3088,7 @@ const WORK_URL = {
     "Sist": "https://youtu.be/j3QVWfLrJUo",
     "Snorky": "https://youtu.be/A6kjEYeavNM",
     "Speaki": "https://youtu.be/N1tmPLmZoXQ",
-    "SpeakiMaid": "",
+    "SpeakiMaid": "https://youtu.be/q6-_Flrnvnw",
     "Sylla": "https://youtu.be/cSu06V-8GKY",
     "Taida": "https://youtu.be/ZAJztHqI7uA",
     "Tig": "https://youtu.be/Xb3_b3sjcm0",
@@ -3543,7 +3557,8 @@ const COSTUME_MAP = {
         "SpeakiMaidSkin1"
     ],
     "里昂": [
-        "Lion"
+        "Lion",
+        "LionSkin3"
     ]
 };
 
@@ -3915,7 +3930,8 @@ const SD_COSTUME = {
         "SpeakiMaidSkin1"
     ],
     "里昂": [
-        "Lion"
+        "Lion",
+        "LionSkin3"
     ]
 };
 
