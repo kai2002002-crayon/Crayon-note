@@ -327,6 +327,13 @@
             "en": "Extra Large Pajama"
         }
     },
+     "Lion": {
+        "name": {
+            "zh-TW": "",
+            "ja": "",
+            "en": ""
+        }
+    },
     "MaestroMK2": {
         "url": "https://i.postimg.cc/mZSvXX4z/Present-List-Maestro-MK2.png",
         "name": {
@@ -712,7 +719,8 @@ const THOUGHT_MAP = {
         "Yumimi": "戴上這個木製面具後，據說不會被野生動物襲擊。建議在森林裡行走時佩戴。",
         "Lethe": "麗息的目的是讓我失去記憶,而不是傷害我的眼睛。 她要我戴上這個,並接受雷射光的照射。",
         "KommySwim": "這是柯米為了反省自己的失誤，誠實地製作的檸檬汁。她會定期帶來讓我喝喝看。",
-        "SpeakiMaid": "正要把它當成撢子揮來揮去時，可麗餅嚇得連忙阻止。據說這其實是能吃的棉花糖。"
+        "SpeakiMaid": "正要把它當成撢子揮來揮去時，可麗餅嚇得連忙阻止。據說這其實是能吃的棉花糖。",
+        "Lion": ""
     },
     "ja": {
         "Alice": "1日に1枚取り出すとその日の運を大体知ることができるというカードブック。魔法のせいか自動でシャッフルしてくれる。",
@@ -793,7 +801,8 @@ const THOUGHT_MAP = {
         "Yumimi": "木でできたこの仮面をつけると野生の獣に攻撃されないらしい？森を歩く時におすすめだそう。",
         "Lethe": "レーテーの目的は私の記憶を消すことであって目の健康を害するものじゃないという。これをかけてレーザーにあたってくれと言ってる。",
         "KommySwim": "コミーがかつての自分のミスを後悔して正直に作ったレモネード。私に試飲してみてと定期的に持ってくる。",
-        "SpeakiMaid": "はたきと勘違いして振り回そうとしたところ、クレープがぎょっとして止めた。 食べるための綿菓子だという。"
+        "SpeakiMaid": "はたきと勘違いして振り回そうとしたところ、クレープがぎょっとして止めた。 食べるための綿菓子だという。",
+        "Lion": ""
     },
     "en": {
         "Alice": "A card deck that roughly tells you this day's fortune by drawing a card once daily. It seems that its magic automatically shuffles the cards.",
@@ -874,7 +883,8 @@ const THOUGHT_MAP = {
         "Yumimi": "A wooden mask said to prevent attacks from wild beasts. But really? However, she recommended me to wear it while wandering in the forest.",
         "Lethe": "Lethe's goal is to make me forget, not harm my eyesight. She handed them to me and said to wear them to get hit by lasers",
         "KommySwim": "Lemonade that Kommy made earnestly, out of remorse for her past mistakes. She regularly brings it to me, asking me to taste it.",
-        "SpeakiMaid": "When she mistook it for a real duster and tried to use it, Crepe freaked out and stopped her. It turned out to be edible cotton candy."
+        "SpeakiMaid": "When she mistook it for a real duster and tried to use it, Crepe freaked out and stopped her. It turned out to be edible cotton candy.",
+        "Lion": ""
     }
 };
 
@@ -958,7 +968,8 @@ const LETTER_MAP = {
         "Yumimi": "嗯~最近我的別墅都沒有人來，想來是教主您特別留意了吧？謝謝！以後如果在森林裡遇到什麼珍貴的藥草或香菇，我會包裝好寄給您!今後也請多多指教，若是您想享受大自然的生活，隨時都可以到附近來玩。但請您務必一個人來喔?因為我不太喜歡別墅裡太過熱鬧。",
         "Lethe": "教主，是我，麗息。沒想到我竟然會寫信給教主。每次我射雷射,教主都會生氣,但我這麼做都是有原因的。希望教主有一天也能明白,我射雷射更深一層的用意。這樣就不會老是只看到教主生氣的表情,也能看看你笑起來的樣子了吧。那你能不能來找我,乖乖按我一發雷射就好?我會等你的。",
         "KommySwim": "教主，我是柯米。柯米在游泳游到一半的時候突然想起教主，所以信紙可能會有點皺皺的。不過沒關係，只要看得清楚字跡就好了。你想知道柯米為什麼游泳游到一半突然寫信嗎﹖因為柯米在游泳的時候突破了自己的極限喔！所以柯米就覺得教主是不是也可以藉由游泳來突破極限呢﹖柯米現在要繼續游泳了，就先寫到這裡囉,教主。",
-        "SpeakiMaid": "你好，教主大人！可麗餅和可麗餅寫信給你囉!小可麗餅寫字還不太靈活，所以這封信是由這個可麗餅代筆的。可麗餅和可麗餅無處可去，原本正煩惱得不得了，真的很感謝教主大人在教團給了我們容身之處！為了報答這份心意，我們每天都有認真打掃喔！很了不起吧﹖雖然工作有點煩悶，但總得做點事抵房租嘛！(小可麗餅叫我一定要寫她一點都不覺得煩)今天工作結束後，我們教團見囉!"
+        "SpeakiMaid": "你好，教主大人！可麗餅和可麗餅寫信給你囉!小可麗餅寫字還不太靈活，所以這封信是由這個可麗餅代筆的。可麗餅和可麗餅無處可去，原本正煩惱得不得了，真的很感謝教主大人在教團給了我們容身之處！為了報答這份心意，我們每天都有認真打掃喔！很了不起吧﹖雖然工作有點煩悶，但總得做點事抵房租嘛！(小可麗餅叫我一定要寫她一點都不覺得煩)今天工作結束後，我們教團見囉!",
+        "Lion": ""
     },
     "ja": {
         "Alice": "教主、覚えてる？鏡の中のお姉さまと一緒に暮らしたいかって聞いたこと。あれ、なかったことにするわ。残念に思うかもしれないけど仕方ないでしょ？だって気づいたんだもの。お姉さまに譲るにはもったいないくらい面白いやつだってことに。私が気に入るなんてめったにないことなんだから、喜んでいいわよ。いつかタロット占いにいらっしゃい。最高の運勢を占ってあげる。もちろん、誰にとっての最高の運勢なのかは内緒だけどね。",
@@ -1039,7 +1050,8 @@ const LETTER_MAP = {
         "Yumimi": "ふ〜ん、最近、誰も私の離れを訪ねて来ないと思ったら、教主様が気を遣ってくれてたのね？ありがとう！今度、森で貴重な薬草とかキノコとかを見つけたら送るね！これからもよろしく。それから、自然の中で過ごしたくなったら、いつでも遊びに来てね！その代わり、一人で来てね。離れが人でガヤガヤするのは嫌だから。",
         "Lethe": "教主う、私よお、レーテーだよぉ。まさか教主に手紙を書く日がくるなんてねぇ。教主は私がレーザーを使う度に怒るけど、これには理由があるのよぉ?教主にもいつか私のレーザーにふか〜い意味があるって気づいてほしいなぁ〜。そうしたら、怒った顔じゃなくて笑顔になれると思うんだぁ。だからねぇ、私のレーザーを真正面から受けてもらえないかなぁ?待ってるよぉ。",
         "KommySwim": "教主、コミーだにゃん。泳いでたら、教主のことを思い出したにゃん。だから紙がちょっとしわくちゃになったかもしれにゃい。\nコミーがなんで急に泳ぐのをやめて手紙を書いたか気になるかにゃ?コミーは泳ぎながらコミーの限界を超えたにゃん。だから教主も泳ぎながら限界を超えるのはどうかなと思ったにゃん。\nコミーはもう泳ぎに行くにゃん。バイバイだにゃん。",
-        "SpeakiMaid": "こんにちは、教主様! クレープとクレーブからお手紙です! 小さいクレープはまだ字を書くのが苦手なので、このクレープが代わりに書いてます。\nクレープとクレープはどっちも行くあてがなくて困ってたんですけど、教主様が教団に居場所をくれたので本当に感謝しているんですっ! その感謝の気持ちを込めて、毎日掃除しているんですよ! えらいですよね? ちょっと飽きてきましたけど、家賃分は働かないとですからねぇ! (小さいクレープは飽きてないって書いてほしいそうです)\n今日もお仕事が終わったら教団で会いましょうね!"
+        "SpeakiMaid": "こんにちは、教主様! クレープとクレーブからお手紙です! 小さいクレープはまだ字を書くのが苦手なので、このクレープが代わりに書いてます。\nクレープとクレープはどっちも行くあてがなくて困ってたんですけど、教主様が教団に居場所をくれたので本当に感謝しているんですっ! その感謝の気持ちを込めて、毎日掃除しているんですよ! えらいですよね? ちょっと飽きてきましたけど、家賃分は働かないとですからねぇ! (小さいクレープは飽きてないって書いてほしいそうです)\n今日もお仕事が終わったら教団で会いましょうね!",
+        "Lion": ""
     },
     "en": {
         "Alice": "Master, remember when I asked if you'd like to live with my sister in the mirror? Yeah, let's forget about that. Disappointed? Well, tough luck, I've realized that you're just way too fun to let go of. You should feel honored... It's not easy to win me over like this. Stop by for a tarot reading soon. I'll make sure it's the best fortune... just don't ask whose it'll be.",
@@ -1120,6 +1132,7 @@ const LETTER_MAP = {
         "Yumimi": "Hmm, I believe I have you to thank for how I haven't had unwanted visitors at my cabin! If I come across any rare herbs or mushrooms in the forest, I'll make sure to send them your way. And hey, if you ever want to escape to nature for a bit, feel free to drop by. Just one thing... please come alone. I'm not a fan of my cabin getting too crowded.",
         "Lethe": "Master, it's me, Lethe. I never thought I'd be writing you a letter. You get mad every time I use my laser, but I've got my reasons. I hope someday you'll understand the deeper meaning behind my laser, too. Then maybe I'll finally get to see you smile instead of looking mad at me all the time. So... could you come see me and actually let me zap you with my laser just once? I'll be waiting.",
         "KommySwim": "Master, it's Kommy. I thought of you while I was swimming, so the paper might be a little wrinkled. But it's okay as long as you can still read it. Wondering why Kommy suddenly stopped swimming to write you a letter? While swimming, Kommy pushed past Kommy's limits. It made me think maybe you could try swimming and push past your limits too. Kommy's going swimming again now. That's all for now, Master.",
-        "SpeakiMaid": "Hello, Master! Crepe and Crepe are writing you a letter! Little Crepe isn't very good at writing yet, so this Crepe is writing the letter. We were both in a bind because we had nowhere to go, and we're really grateful that you made room for us at the Order! That's why we clean every day to show our gratitude! Aren't we good? It does get a little boring, but we have to earn our keep! (Little Crepe wants me to write that cleaning isn't boring.) See you at the Order after work today!"
+        "SpeakiMaid": "Hello, Master! Crepe and Crepe are writing you a letter! Little Crepe isn't very good at writing yet, so this Crepe is writing the letter. We were both in a bind because we had nowhere to go, and we're really grateful that you made room for us at the Order! That's why we clean every day to show our gratitude! Aren't we good? It does get a little boring, but we have to earn our keep! (Little Crepe wants me to write that cleaning isn't boring.) See you at the Order after work today!",
+        "Lion": ""
     }
 };
