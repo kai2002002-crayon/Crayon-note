@@ -327,13 +327,6 @@
             "en": "Extra Large Pajama"
         }
     },
-     "Lion": {
-        "name": {
-            "zh-TW": "",
-            "ja": "",
-            "en": ""
-        }
-    },
     "MaestroMK2": {
         "url": "https://i.postimg.cc/mZSvXX4z/Present-List-Maestro-MK2.png",
         "name": {
@@ -417,9 +410,9 @@
     "Polan": {
         "url": "",
         "name": {
-            "zh-TW": "",
-            "ja": "",
-            "en": ""
+            "zh-TW": "妖精軍官旗幟",
+            "ja": "妖精将校の旗",
+            "en": "Sprite Officer's Flag"
         }
     },
     "Posher": {
@@ -690,7 +683,7 @@ const THOUGHT_MAP = {
         "Ner": "這是寧琉當初教導並撫養貝麗塔和艾爾芬的日記。真不愧是寧琉、詳實紀錄了一切。",
         "Picora": "皮可菈親自製作的貼紙簿，上面貼滿了表達各種感情和表情符號的貼紙。",
         "Pira": "不是黃金，而是由黃鐵礦製成的硬幣。這似乎是琵拉開始認同自我價值的象徵。",
-        "Polan": "",
+        "Polan": "整齊摺疊好、上頭印有妖精王國象徵的旗幟。據說是衛兵隊裡最貴重的物品。",
         "Posher": "為了照顧我的健康而送的葡萄汁，送得太頻繁了，根本喝不完。",
         "RenewaAwaken": "雷內瓦會收集已下檔作品的海報帶來給我。這些是以在艾利亞斯經歷的冒險為基礎製作的作品海報。",
         "Rim": "琳扭扭捏捏地送給我的茶杯套組。她每次來我房間時都想用這個一起喝茶。",
@@ -719,8 +712,7 @@ const THOUGHT_MAP = {
         "Yumimi": "戴上這個木製面具後，據說不會被野生動物襲擊。建議在森林裡行走時佩戴。",
         "Lethe": "麗息的目的是讓我失去記憶,而不是傷害我的眼睛。 她要我戴上這個,並接受雷射光的照射。",
         "KommySwim": "這是柯米為了反省自己的失誤，誠實地製作的檸檬汁。她會定期帶來讓我喝喝看。",
-        "SpeakiMaid": "正要把它當成撢子揮來揮去時，可麗餅嚇得連忙阻止。據說這其實是能吃的棉花糖。",
-        "Lion": ""
+        "SpeakiMaid": "正要把它當成撢子揮來揮去時，可麗餅嚇得連忙阻止。據說這其實是能吃的棉花糖。"
     },
     "ja": {
         "Alice": "1日に1枚取り出すとその日の運を大体知ることができるというカードブック。魔法のせいか自動でシャッフルしてくれる。",
@@ -772,7 +764,7 @@ const THOUGHT_MAP = {
         "Ner": "エルフィンはもちろん、べリータを初めて担当して教育し育てていた頃の日誌。ネルらしく細かく内容を書き留めてある。",
         "Picora": "ピコラが直接作ったステッカーブック。色んな感情とエモーションを表現したステッカーでいっぱい。",
         "Pira": "金じゃない黄鉄鉱で作られたコイン。ビラが自分だけの価値を自ら納得し始めたという意味が込められているようだ。",
-        "Polan": "",
+        "Polan": "きちんと畳まれた、妖精王国のシンボルが刻まれた旗。近衛隊にとって最も大切な物だという。",
         "Posher": "私の健康を考えて送ってくれたブドウジュース。あまりにも頻繁に送ってくるので飲み切れないと思う。",
         "RenewaAwaken": "リニュアは上映が終わった作品のポスターを集めて持って来てくれる。エーリアスで経験した冒険を元に作った作品のポスター。",
         "Rim": "リムがぎこちない感じで私にプレゼントした茶器セット。私の部屋に来る度これで一緒にお茶を飲みたいという。",
@@ -801,8 +793,7 @@ const THOUGHT_MAP = {
         "Yumimi": "木でできたこの仮面をつけると野生の獣に攻撃されないらしい？森を歩く時におすすめだそう。",
         "Lethe": "レーテーの目的は私の記憶を消すことであって目の健康を害するものじゃないという。これをかけてレーザーにあたってくれと言ってる。",
         "KommySwim": "コミーがかつての自分のミスを後悔して正直に作ったレモネード。私に試飲してみてと定期的に持ってくる。",
-        "SpeakiMaid": "はたきと勘違いして振り回そうとしたところ、クレープがぎょっとして止めた。 食べるための綿菓子だという。",
-        "Lion": ""
+        "SpeakiMaid": "はたきと勘違いして振り回そうとしたところ、クレープがぎょっとして止めた。 食べるための綿菓子だという。"
     },
     "en": {
         "Alice": "A card deck that roughly tells you this day's fortune by drawing a card once daily. It seems that its magic automatically shuffles the cards.",
@@ -854,7 +845,7 @@ const THOUGHT_MAP = {
         "Ner": "A diary of the old days when Ner was taking care of and educating Erpin and Belita. As expected of Ner, it is written meticulously.",
         "Picora": "A sticker book that Picora made by herself. It's full of stickers showing various emotions and emojis.",
         "Pira": "A coin made from pyrite instead of gold. It seems Pira has started to find and accept her own worth.",
-        "Polan": "",
+        "Polan": "A neatly folded flag bearing the Sprite Kingdom's emblem. Apparently, it's the most important item to the kingdom's guards.",
         "Posher": "Grape juice that Posher sent me, as she worries about my health. She sends it too often, so that I can't finish it all.",
         "RenewaAwaken": "Posters of films based on adventures that took place in Elias. When they finish screening, Renewa collects them and brings them to me.",
         "Rim": "A teacup set that Rim gifted to me shyly. She said she wants to drink tea together every time she visits my room.",
@@ -883,8 +874,7 @@ const THOUGHT_MAP = {
         "Yumimi": "A wooden mask said to prevent attacks from wild beasts. But really? However, she recommended me to wear it while wandering in the forest.",
         "Lethe": "Lethe's goal is to make me forget, not harm my eyesight. She handed them to me and said to wear them to get hit by lasers",
         "KommySwim": "Lemonade that Kommy made earnestly, out of remorse for her past mistakes. She regularly brings it to me, asking me to taste it.",
-        "SpeakiMaid": "When she mistook it for a real duster and tried to use it, Crepe freaked out and stopped her. It turned out to be edible cotton candy.",
-        "Lion": ""
+        "SpeakiMaid": "When she mistook it for a real duster and tried to use it, Crepe freaked out and stopped her. It turned out to be edible cotton candy."
     }
 };
 
@@ -939,7 +929,7 @@ const LETTER_MAP = {
         "Ner": "教主大人,您好。\n雖然說這個可能有點突然,但我最近常常覺得,我們世界樹教團的教主不是別人而是您,真是太好了。希望您今後也能繼續留在我和女王大人的身邊。對了, 昨天我沒收到您的修養錄,您應該還在寫對吧?我會等您的。\n寧琉敬上。",
         "Picora": "師父！您好嗎？您永遠的弟子，皮可菈寫信給您！能和師父在一起的每一天，都像在作夢一樣。不但能得到師父變成貼紙、變成髮夾的教誨，還能一起聊些生活瑣事、一起吃好吃的東西，對我來說真的是莫大的幸福！為了成為不給師父添麻煩的帥氣弟子，皮可菈會更加努力的！",
         "Pira": "老大,老大。是我琵拉啦。\n這可不是叫你來借錢的信，放心吧。只是……想謝謝你一直以來各方面的照顧,才寫了這封信,別想太多。\n之前我還在想,其他傢伙為什麼都那麼愛跟著你跑, 現在好像有點懂了。\n以後要是有不錯的生意點子,我會偷偷聯絡你,別錯過好機會囉?那就下次見啦,老大。",
-        "Polan": "",
+        "Polan": "你好，教主大人。\n我是妖精王國的衛兵隊長波朗！與教主大人認識並共度了這麼長的時間後，我好像稍微能理解為什麼艾爾芬女王大人會這麼依賴並感謝教主大人了。無論是在教團周圍巡邏巧遇時親切向我打招呼的模樣，還是在宴會廳裡特地找出喜歡的食物並親手製作的模樣……想必就是因為這樣，女王大人和其他居民才會如此認同教主大人吧。\n今後無論是我還是女王大人，以及妖精王國和艾利亞斯這裡，都請多多指教了!",
         "Posher": "教主，我這次又製作了一種新藥水，要不要來試試看？我已經說過很多次了，像我的藥水這樣苦口的東西，才是對身體好的，你懂的吧？不過嘛，為了教主，我可以破例考慮一下製作一款味道好一點的藥水。當然，也別抱太高期待，畢竟味道的好壞是很主觀的。呵呵。有空的話，記得來找我玩。我會等著你的。",
         "RenewaAwaken": "一直四處漂泊的我，從沒想過自己能和誰結下這麼深的牽絆。也因此，現在的每一個瞬間都顯得格外特別，有時也會覺得有些不自在。我經歷過無數個艾利亞斯，也看過許多地方，但唯獨對教主大人，我懷抱著特別的期待。能在這條時間線遇見教主大人，讓我心裡有些感謝。願艾利亞斯能為教主大人帶來幸福。",
         "Rim": "在山坡上的偏僻小屋獨自生活的我，自從來到宴會廳後結識了許多朋友。似乎也有喜歡我笑話的朋友，讓我感到欣慰。喜歡檸檬茶的朋友多嗎？希望有一天朋友們也能來我家玩。多虧教主大人在宴會廳讓我認識了這麼多使者，真是太好了。",
@@ -968,8 +958,7 @@ const LETTER_MAP = {
         "Yumimi": "嗯~最近我的別墅都沒有人來，想來是教主您特別留意了吧？謝謝！以後如果在森林裡遇到什麼珍貴的藥草或香菇，我會包裝好寄給您!今後也請多多指教，若是您想享受大自然的生活，隨時都可以到附近來玩。但請您務必一個人來喔?因為我不太喜歡別墅裡太過熱鬧。",
         "Lethe": "教主，是我，麗息。沒想到我竟然會寫信給教主。每次我射雷射,教主都會生氣,但我這麼做都是有原因的。希望教主有一天也能明白,我射雷射更深一層的用意。這樣就不會老是只看到教主生氣的表情,也能看看你笑起來的樣子了吧。那你能不能來找我,乖乖按我一發雷射就好?我會等你的。",
         "KommySwim": "教主，我是柯米。柯米在游泳游到一半的時候突然想起教主，所以信紙可能會有點皺皺的。不過沒關係，只要看得清楚字跡就好了。你想知道柯米為什麼游泳游到一半突然寫信嗎﹖因為柯米在游泳的時候突破了自己的極限喔！所以柯米就覺得教主是不是也可以藉由游泳來突破極限呢﹖柯米現在要繼續游泳了，就先寫到這裡囉,教主。",
-        "SpeakiMaid": "你好，教主大人！可麗餅和可麗餅寫信給你囉!小可麗餅寫字還不太靈活，所以這封信是由這個可麗餅代筆的。可麗餅和可麗餅無處可去，原本正煩惱得不得了，真的很感謝教主大人在教團給了我們容身之處！為了報答這份心意，我們每天都有認真打掃喔！很了不起吧﹖雖然工作有點煩悶，但總得做點事抵房租嘛！(小可麗餅叫我一定要寫她一點都不覺得煩)今天工作結束後，我們教團見囉!",
-        "Lion": ""
+        "SpeakiMaid": "你好，教主大人！可麗餅和可麗餅寫信給你囉!小可麗餅寫字還不太靈活，所以這封信是由這個可麗餅代筆的。可麗餅和可麗餅無處可去，原本正煩惱得不得了，真的很感謝教主大人在教團給了我們容身之處！為了報答這份心意，我們每天都有認真打掃喔！很了不起吧﹖雖然工作有點煩悶，但總得做點事抵房租嘛！(小可麗餅叫我一定要寫她一點都不覺得煩)今天工作結束後，我們教團見囉!"
     },
     "ja": {
         "Alice": "教主、覚えてる？鏡の中のお姉さまと一緒に暮らしたいかって聞いたこと。あれ、なかったことにするわ。残念に思うかもしれないけど仕方ないでしょ？だって気づいたんだもの。お姉さまに譲るにはもったいないくらい面白いやつだってことに。私が気に入るなんてめったにないことなんだから、喜んでいいわよ。いつかタロット占いにいらっしゃい。最高の運勢を占ってあげる。もちろん、誰にとっての最高の運勢なのかは内緒だけどね。",
@@ -1021,7 +1010,7 @@ const LETTER_MAP = {
         "Ner": "こんにちは、教主様。\n今さらかも知れませんが、私たち世界樹教団の教主様があなたで良かったと思っています。これからも私や女王様のそばにいてくださると嬉しいです。そういえば、昨日の修養録をまだいただいておりませんが、作成中なのでしょうか？お待ちしております。\nネルより。",
         "Picora": "師匠様！こんにちは！師匠様の永遠の弟子、ピコラが手紙を送ります！師匠様との毎日は本当に夢みたいです。師匠様からステッカーや髪飾りの作り方を教えてもらったり、たわいもない話をしたり、それに美味しいものが食べられるなんて！師匠様に恥をかかせない素敵な弟子になれるように、もっと頑張ります！",
         "Pira": "やぁやぁ。ピラやで。融資の手紙やないから安心しいや。\n今まで･･････いろいろ世話ぁ焼いてもろうたのがうれしゅうて書いただけやねん、別に気にすることあらへんで。なんで他の連中に慕われてるのか気になっとったんやけど、今は分かる気がすんねん。これからもええビジネスのネタがあったらこっそり連絡入れたるからな。チャンスは掴まなあかんでぇ?\nほなまたな。",
-        "Polan": "",
+        "Polan": "こんにちは、教主様。妖精王国の近衛隊長ボランであります!\n教主様とは長い間共に過ごしてきましたが、エルフィン女王様が、なぜあのように教主様を頼って感謝しているのか、少し理解できた気がします。教団の周辺をパトロールする際に挨拶してくださったり、宴会場で好きな食べ物を作ってくださったりする、その気配りを･･････女王様も、他の住民も認めているということだと思います。\nこれからも私やせ王様を。そして妖精王国と、このエーリアスをよろしくお願いします!",
         "Posher": "教主、新しいポーションを作ったけど味見しに来る？いつも言ってるけど、私のポーションが「良薬口に苦し」ってのは分かってるわよね？だけど教主のためなら……一度くらいは味を考慮したポーションを作ってもいいわ。でも、あまり期待しないでね。味の基準はそれぞれだから。ふふ。暇になったら、遊びに来てね。待ってるわ。",
         "RenewaAwaken": "流れ者だった私が、誰かとプライベートで深い繋がりができるなんて想像したこともなかったです。おかげで今の1秒1秒が特別で、時にはぎこちなくも感じます。いろいろな時代のエーリアスを経験して、さまざまなのものを見てきましたが、教主様には特別な期待を抱いてしまいます。教主様に出会わせてくれたこの時間軸に、少し感謝しています。エーリアスが、教主様にとって幸せな場所でありますように。",
         "Rim": "丘の上に独りで暮らしていた私にも……宴会場でたくさんの友達ができました。私のギャグを気に入ってくれる友達もいて嬉しいです。レモンティーを好きな人がいたら……いつか私の家に招待したいなと思っています。教主のおかげで、たくさんの使徒と出会えました……ありがとうございます。",
@@ -1050,8 +1039,7 @@ const LETTER_MAP = {
         "Yumimi": "ふ〜ん、最近、誰も私の離れを訪ねて来ないと思ったら、教主様が気を遣ってくれてたのね？ありがとう！今度、森で貴重な薬草とかキノコとかを見つけたら送るね！これからもよろしく。それから、自然の中で過ごしたくなったら、いつでも遊びに来てね！その代わり、一人で来てね。離れが人でガヤガヤするのは嫌だから。",
         "Lethe": "教主う、私よお、レーテーだよぉ。まさか教主に手紙を書く日がくるなんてねぇ。教主は私がレーザーを使う度に怒るけど、これには理由があるのよぉ?教主にもいつか私のレーザーにふか〜い意味があるって気づいてほしいなぁ〜。そうしたら、怒った顔じゃなくて笑顔になれると思うんだぁ。だからねぇ、私のレーザーを真正面から受けてもらえないかなぁ?待ってるよぉ。",
         "KommySwim": "教主、コミーだにゃん。泳いでたら、教主のことを思い出したにゃん。だから紙がちょっとしわくちゃになったかもしれにゃい。\nコミーがなんで急に泳ぐのをやめて手紙を書いたか気になるかにゃ?コミーは泳ぎながらコミーの限界を超えたにゃん。だから教主も泳ぎながら限界を超えるのはどうかなと思ったにゃん。\nコミーはもう泳ぎに行くにゃん。バイバイだにゃん。",
-        "SpeakiMaid": "こんにちは、教主様! クレープとクレーブからお手紙です! 小さいクレープはまだ字を書くのが苦手なので、このクレープが代わりに書いてます。\nクレープとクレープはどっちも行くあてがなくて困ってたんですけど、教主様が教団に居場所をくれたので本当に感謝しているんですっ! その感謝の気持ちを込めて、毎日掃除しているんですよ! えらいですよね? ちょっと飽きてきましたけど、家賃分は働かないとですからねぇ! (小さいクレープは飽きてないって書いてほしいそうです)\n今日もお仕事が終わったら教団で会いましょうね!",
-        "Lion": ""
+        "SpeakiMaid": "こんにちは、教主様! クレープとクレーブからお手紙です! 小さいクレープはまだ字を書くのが苦手なので、このクレープが代わりに書いてます。\nクレープとクレープはどっちも行くあてがなくて困ってたんですけど、教主様が教団に居場所をくれたので本当に感謝しているんですっ! その感謝の気持ちを込めて、毎日掃除しているんですよ! えらいですよね? ちょっと飽きてきましたけど、家賃分は働かないとですからねぇ! (小さいクレープは飽きてないって書いてほしいそうです)\n今日もお仕事が終わったら教団で会いましょうね!"
     },
     "en": {
         "Alice": "Master, remember when I asked if you'd like to live with my sister in the mirror? Yeah, let's forget about that. Disappointed? Well, tough luck, I've realized that you're just way too fun to let go of. You should feel honored... It's not easy to win me over like this. Stop by for a tarot reading soon. I'll make sure it's the best fortune... just don't ask whose it'll be.",
@@ -1103,7 +1091,7 @@ const LETTER_MAP = {
         "Ner": "Hello, Master.\nThis may sound a little out of nowhere, but lately I often find myself thinking how fortunate it is that you, and no one else, are the Master of our Yggdrasil Order. I hope you will continue to remain by my side and by Her Majesty's as well. Oh, and before I forget, I did not receive your diary yesterday. You are still working on it, I assume? I shall be waiting.\nSincerely, Ner.",
         "Picora": "Master! Hello! Your eternal disciple, Picora, is writing you a letter! Every single day with you feels like a dream come true. Your teachings don't just become stickers and hairpins for thought, sharing little everyday stories together, and eating delicious food, it brings such great happiness to me! I'll work even harder to become a wonderful disciple who won't be a burden to you, Master!",
         "Pira": "Oi, oi, it's me, Pira.\nRelax, this ain't a collection letter. I'm just writing cause I'm grateful for how much you've looked out for me all this time, so don't make a big deal outta it.\nI didn't get why the others were so obsessed with you, but I finally think I get it, yarou. I'll reach out if a sweet business opportunity pops up, so don't miss the boat.\nCatch you later, oyabun.",
-        "Polan": "",
+        "Polan": "Greetings, Master! Polan here, the Sprite Kingdom's Guard Captain!\nAfter all this time together, I think I understand why Her Majesty relies on you and is so grateful to you. You always greet me on my patrols around the Order. At the Banquet Hall, you even find out what we like to eat and cook it for us... No wonder Her Majesty and the other residents respect you.\nPlease keep looking out for me and Her Majesty. And for the Sprite Kingdom and all of Elias, too!",
         "Posher": "Hey, Master, I've made a new potion. How about you come and give it a try? I've told you before, just like my potions, things that taste bitter are actually good for you, right? For you, though, I'll try making one that actually tastes pleasant. Don't get your hopes up, though... taste is all relative, after all. Hehe. Drop by when you have time. I'll be waiting.",
         "RenewaAwaken": "I've spent most of my life wandering from place to place, so I never imagined I'd grow so close to someone. That's why every moment feels more precious, and sometimes a little awkward. I've seen many places across countless versions of Elias, but I find myself holding special expectations for you, Master. I'm somewhat grateful to this timeline for allowing me to meet you. I hope Elias brings you nothing but happiness, Master.",
         "Rim": "I used to live alone in a secluded house on a hill, but coming to the banquet hall has allowed me to make many friends. I'm tickled pink that there seem to be some who like my jokes. Are there more who are about that lemon tea life? I can't wait for my friends to come by my house someday. I'm grateful that the Master allowed me to meet many Apostles at the banquet hall.",
@@ -1132,7 +1120,6 @@ const LETTER_MAP = {
         "Yumimi": "Hmm, I believe I have you to thank for how I haven't had unwanted visitors at my cabin! If I come across any rare herbs or mushrooms in the forest, I'll make sure to send them your way. And hey, if you ever want to escape to nature for a bit, feel free to drop by. Just one thing... please come alone. I'm not a fan of my cabin getting too crowded.",
         "Lethe": "Master, it's me, Lethe. I never thought I'd be writing you a letter. You get mad every time I use my laser, but I've got my reasons. I hope someday you'll understand the deeper meaning behind my laser, too. Then maybe I'll finally get to see you smile instead of looking mad at me all the time. So... could you come see me and actually let me zap you with my laser just once? I'll be waiting.",
         "KommySwim": "Master, it's Kommy. I thought of you while I was swimming, so the paper might be a little wrinkled. But it's okay as long as you can still read it. Wondering why Kommy suddenly stopped swimming to write you a letter? While swimming, Kommy pushed past Kommy's limits. It made me think maybe you could try swimming and push past your limits too. Kommy's going swimming again now. That's all for now, Master.",
-        "SpeakiMaid": "Hello, Master! Crepe and Crepe are writing you a letter! Little Crepe isn't very good at writing yet, so this Crepe is writing the letter. We were both in a bind because we had nowhere to go, and we're really grateful that you made room for us at the Order! That's why we clean every day to show our gratitude! Aren't we good? It does get a little boring, but we have to earn our keep! (Little Crepe wants me to write that cleaning isn't boring.) See you at the Order after work today!",
-        "Lion": ""
+        "SpeakiMaid": "Hello, Master! Crepe and Crepe are writing you a letter! Little Crepe isn't very good at writing yet, so this Crepe is writing the letter. We were both in a bind because we had nowhere to go, and we're really grateful that you made room for us at the Order! That's why we clean every day to show our gratitude! Aren't we good? It does get a little boring, but we have to earn our keep! (Little Crepe wants me to write that cleaning isn't boring.) See you at the Order after work today!"
     }
 };
