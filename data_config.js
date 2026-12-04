@@ -359,9 +359,9 @@ const CARD_SCHEDULE = [
         type: "Artifact"
     },
 	{
-        start: "2026-11-19T17:00:00+09:00",
-        end: "2026-12-03T10:59:59+09:00",
-        id: "Artifact121",
+        start: "2026-12-03T17:00:00+09:00",
+        end: "2026-12-17T10:59:59+09:00",
+        id: "Artifact122",
         type: "Artifact"
     },
 ];
