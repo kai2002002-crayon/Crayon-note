@@ -182,6 +182,19 @@
             </section>
         </div>
         <script>
+            // 🌟 補回全域語言變數與翻譯函式 t()
+            window.currentLang = localStorage.getItem('user_lang') || 'zh-TW';
+
+            function t(key) {
+                if (!key) return '';
+                const cleanKey = String(key).trim();
+                const lang = window.currentLang || 'zh-TW';
+                const safeLang = (typeof LANG_DICT !== 'undefined' && LANG_DICT[lang]) ? lang : 'zh-TW';
+                if (typeof LANG_DICT !== 'undefined' && LANG_DICT[safeLang] && LANG_DICT[safeLang][cleanKey]) {
+                    return LANG_DICT[safeLang][cleanKey];
+                }
+                return cleanKey;
+            }
             // 🌟 處理語言切換
             function changeLang(lang) {
             localStorage.setItem('user_lang', lang);
@@ -369,9 +382,15 @@
             }
             
             function updatePersonalityBtns(selectedP) {
+                const targetText = t(selectedP);
                 document.querySelectorAll('.p-sub-btn').forEach(b => {
-                    if(b.innerText === selectedP) { b.classList.add('bg-purple-500', 'text-white', 'border-purple-600'); b.classList.remove('bg-gray-50', 'text-black', 'dark:bg-gray-800'); } 
-                    else { b.classList.remove('bg-purple-500', 'text-white', 'border-purple-600'); b.classList.add('bg-gray-50', 'text-black', 'dark:bg-gray-800'); }
+                    if (b.innerText === targetText) {
+                        b.classList.add('bg-purple-500', 'text-white', 'border-purple-600');
+                        b.classList.remove('bg-gray-50', 'text-black', 'dark:bg-gray-800');
+                    } else {
+                        b.classList.remove('bg-purple-500', 'text-white', 'border-purple-600');
+                        b.classList.add('bg-gray-50', 'text-black', 'dark:bg-gray-800');
+                    }
                 });
             }
             
