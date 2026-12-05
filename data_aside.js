@@ -2720,7 +2720,7 @@
             }
         }
     },
-     "Lion": {
+    "Lion": {
         "asideIcon": "",
         "totalName": {
             "zh": "獅子訊號",
@@ -2731,86 +2731,115 @@
             "1": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "審判時間",
+                    "ja": "審判の時間",
+                    "en": "Time for judgement"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "增加穿戴者的最大HP、物理防禦力、魔法防禦力、爆擊抵抗與爆擊傷害抵抗。",
+                    "ja": "着用者の最大HP、物理防御力、魔法防御力、会心抵抗、会心ダメージ抵抗が増加する。",
+                    "en": "Increases the bearer's Max HP, Physical Defense, Magical Defense, Critical Hit Resistance, and Critical Damage Resistance."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "最大HP增加:6%",
+                        "物理防禦力增加:6%",
+                        "魔法防禦力增加:6%",
+                        "爆擊抵抗增加:6%",
+                        "爆擊傷害抵抗增加:6%"
                     ],
                     "ja": [
-                        ""
+                        "最大HP増加: 6%",
+                        "物理防御力増加: 6%",
+                        "魔法防御力増加: 6%",
+                        "会心抵抗増加: 6%",
+                        "会心ダメージ抵抗増加: 6%"
                     ],
                     "en": [
-                        ""
+                        "Physical DEF Increase: 6%",
+                        "Magical DEF Increase: 6%",
+                        "CRIT Resistance Increase: 6%",
+                        "CRIT DMG Resistance Increase: 6%"
                     ]
                 }
             },
             "2": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "英雄的正義棒",
+                    "ja": "ヒーローの正義の鉄槌",
+                    "en": "Heroine's Gavel of Justice"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "敵人獲得護盾時，恢復自身HP，並對持有護盾的敵人砸下審判之槌，解除1個護盾。審判之槌會造成物理傷害，並賦予審判。\n",
+                    "ja": "敵がシールドを付与すると自身のHPを回復し、シールドが付与された敵に審判のハンマーを振り下ろしてシールドを1個解除する。\n審判のハンマーは敵に物理ダメージを与え、審判を付与する。",
+                    "en": "When an enemy gains a Shield, she recovers HP and slams her Hammer of judgement onto shielded enemies to remove 1 Shield. Her Hammer of judgement deals Physical Damage to the enemy and applies judgement."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "審判:減少目標對里昂造成的傷害量。",
+                        "審判之槌冷卻時間:10秒",
+                        "HP恢復:最大HP的30%",
+                        "審判之械槌物理傷害:666%",
+                        "審判叠加1層時傷害量減少:15%",
+                        "審判持續時間:15秒"
                     ],
                     "ja": [
-                        ""
+                        "審判: 対象がリオンに与えるダメージ量が減少する。",
+                        "審判のハンマーのクールタイム: 10秒",
+                        "HP回復: 最大HPの30%",
+                        "審判のハンマーの物理ダメージ: 666%",
+                        "審判の1スタック時のダメージ量減少: 15%",
+                        "審判の持続時間: 15秒"
                     ],
                     "en": [
-                        ""
+                        "judgement: Reduces the target's Outgoing Damage to Lion.",
+                        "Hammer of judgement Cooldown:10s",
+                        "HP Recovery: 30% of Max HP",
+                        "Hammer of judgement Physical DMG: 666%",
+                        "DMG Reduction per judgement Stack: 15%",
+                        "Judgement Duration: 15s"
                     ]
                 }
             },
             "3": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "英雄幼苗",
+                    "ja": "ヒーローのホープ",
+                    "en": "Budding Heroine"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "增加所有友軍的最大HP,並減少所有友軍受到敵人的傷害量。",
+                    "ja": "味方全員の最大HPを増加させ、味方全員の敵からの被ダメージ量を減少させる。",
+                    "en": "Increases all allies' Max HP and reduces all allies' Incoming Damage from enemies."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "最大HP增加:7.2%",
+                        "受到的傷害量減少:4.5%"
                     ],
                     "ja": [
-                        ""
+                        "最大HP増加: 7.2%",
+                        "被ダメージ量減少: 4.5%"
                     ],
                     "en": [
-                        ""
+                        "Max HP Increase: 7.2%",
+                        "Incoming DMG Reduction: 4.5%"
                     ]
                 },
                 "globalEffects": {
                     "zh": [
-                        "全體 %",
-                        "全體 %"
+                        "全體HP 3%",
+                        "全體物理防禦力 3%"
                     ],
                     "ja": [
-                        "全体 %",
-                        "全体 %"
+                        "全体HP 3%",
+                        "全体物理防御力 3%"
                     ],
                     "en": [
-                        "All %",
-                        "All %"
+                        "All HP 3%",
+                        "All Physical DEF 3%"
                     ]
                 }
             }

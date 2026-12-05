@@ -8627,65 +8627,101 @@
         "skills": {
             "zh-TW": {
                 "normalAttack": {
-                    "basic": "",
-                    "enhanced": ""
+                    "basic": "揮動法槌，對敵人造成物理傷害。攻擊持有3層審判的敵人時，會讓印章砸下，造成物理傷害。 [審判:減少目標對里昂造成的傷害量。] [物理傷害:80% [印章物理傷害:160%",
+                    "enhanced": "每3次攻擊會用力砸下法輪,對命中的敵人造成範圍物理傷害，並賦予審判。審判最多可疊加3層。 [審判:減少目標對里昂造成的傷害量。][物理傷害:120%][審判疊加1層時傷害量減少:15%][審判持續時間:15秒]"
                 },
                 "normalSkill": {
-                    "name": "",
-                    "desc": "",
-                    "stats": []
+                    "name": "有罪宣告",
+                    "desc": "斥責前方敵人，賦予審判並施加挑釁。審判最多可疊加3層。",
+                    "stats": [
+                        "審判:減少目標對里昂造成的傷害量。",
+                        "挑釁:使目標對發動挑釁的單位進行基本攻擊。",
+                        "審判疊加1層時傷害量減少:15%",
+                        "審判持續時間:15秒",
+                        "挑釁持續時間:5.1秒"
+                    ]
                 },
                 "ultimateSkill": {
-                    "name": "",
-                    "desc": "",
-                    "cooldown": "",
-                    "stats": []
+                    "name": "即決審判",
+                    "desc": "揮動法槌，對敵人造成3次範圍物理傷害。最後一擊會解除敵人1個護盾，並造成更高傷害。",
+                    "cooldown": "26秒",
+                    "stats": [
+                        "物理傷害︰840%",
+                        "最後一擊物理傷害︰630%"
+                    ]
                 },
                 "passiveSkill": {
-                    "desc": "",
-                    "stats": []
+                    "desc": "回合開始時，在一定時間內給予自身無敵效果。",
+                    "stats": [
+                        "無敵:對所有傷害和減益效果免疫。",
+                        "無敵持續時間:6.3秒"
+                    ]
                 }
             },
             "ja": {
                 "normalAttack": {
-                    "basic": "",
-                    "enhanced": ""
+                    "basic": "裁きの槌を振り回し、敵に物理ダメージを与える。審判を3スタック所持している敵を攻撃すると、ハンコを落として物理ダメージを与える。 [審判: 対象がリオンに与えるダメージ量が減少する。][物理ダメージ: 80%][ハンコの物理ダメージ: 160%]",
+                    "enhanced": "3回目の攻撃ごとに裁きの槌を大きく振り下ろす。裁きの槌が命中した敵に範囲物理ダメージを与え、審判を付与する。審判は最大3つまでスタックする。 [審判: 対象がリオンに与えるダメージ量が減少する。][物理ダメージ: 120%][審判の1スタック時のダメージ量減少: 15%][審判の持続時間: 15秒]"
                 },
                 "normalSkill": {
-                    "name": "",
-                    "desc": "",
-                    "stats": []
+                    "name": "有罪宣言",
+                    "desc": "前方の敵を叱りつけ、審判を付与して挑発する。審判は最大3つまでスタックする。",
+                    "stats": [
+                        "審判: 対象がリオンに与えるダメージ量が減少する。",
+                        "挑発: 挑発した対象を基本攻撃で攻撃する。",
+                        "審判の1スタック時のダメージ量減少: 15%",
+                        "審判の持続時間: 15秒",
+                        "挑発の持続時間: 5.1秒"
+                    ]
                 },
                 "ultimateSkill": {
-                    "name": "",
-                    "desc": "",
-                    "cooldown": "",
-                    "stats": []
+                    "name": "即決審判",
+                    "desc": "裁きの槌を振り回し、敵に範囲物理ダメージを3回与える。最後の一撃は敵のシールドを1個解除し、より大きなダメージを与える。",
+                    "cooldown": "26秒",
+                    "stats": [
+                        "物理ダメージ: 840%",
+                        "最後の一撃の物理ダメージ: 630%"
+                    ]
                 },
                 "passiveSkill": {
-                    "desc": "",
-                    "stats": []
+                    "desc": "ウェーブ開始時、一定時間自身に無敵を付与する。",
+                    "stats": [
+                        "無敵: 全てのダメージ及びデバフの免疫を得る。",
+                        "無敵の持続時間: 6.3秒"
+                    ]
                 }
             },
             "en": {
                 "normalAttack": {
-                    "basic": "",
-                    "enhanced": ""
+                    "basic": "Swings her gavel, dealing Physical Damage to the enemy. When attacking an enemy with 3 stacks of judgement, drops a seal that deals Physical Damage. [Judgement: Reduces the target's Outgoing Damage to Lion.][Physical DMG: 80%][Seal Physical DMG: 160%]",
+                    "enhanced": "Every third attack, she swings her gavel down hard, Deals AoE Physical Damage to enemies hit by her gavel and applies judgement. Judgement stacks up to 3 times. [judgement: Reduces the target's Outgoing Damage to Lion.][Physical DMG: 120%][DMG Reduction per judgement Stack: 15%] [Judgement Duration: 15s]"
                 },
                 "normalSkill": {
-                    "name": "",
-                    "desc": "",
-                    "stats": []
+                    "name": "Declared Guilty",
+                    "desc": "Rebukes enemies in front, applying judgement and Taunt. Judgement stacks up to 3 times.",
+                    "stats": [
+                        "Judgement: Reduces the target's Outgoing Damage to Lion.",
+                        "Taunt: Provokes Basic Attacks on the taunt.",
+                        "DMG Reduction per judgement Stack: 15%",
+                        "judgement Duration: 15s",
+                        "Taunt Duration: 5.1s"
+                    ]
                 },
                 "ultimateSkill": {
-                    "name": "",
-                    "desc": "",
-                    "cooldown": "",
-                    "stats": []
+                    "name": "Summary judgement",
+                    "desc": "Swings her gavel, dealing AoE Physical Damage to enemies 3 times. The final hit removes 1 Shield from enemies and deals greater damage.",
+                    "cooldown": "26s",
+                    "stats": [
+                        "Physical DMG: 840%",
+                        "Final Hit Physical DMG: 630%"
+                    ]
                 },
                 "passiveSkill": {
-                    "desc": "",
-                    "stats": []
+                    "desc": "At the start of a wave, applies Invincible to herself. for a set period of time.",
+                    "stats": [
+                        "Invincible: Immune to all damage and debuffs.",
+                        "Invincible Duration: 6.3s"
+                    ]
                 }
             }
         },
