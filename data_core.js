@@ -3494,6 +3494,7 @@ const COSTUME_MAP = {
     "艾爾芬": [
         "Erpin",
         "ErpinSkin1",
+        "ErpinSkin2",
         "ErpinSkin3"
     ],
     "莉絲蒂": [
@@ -3867,6 +3868,7 @@ const SD_COSTUME = {
     "艾爾芬": [
         "Erpin",
         "ErpinSkin1",
+        "ErpinSkin2",
         "ErpinSkin3"
     ],
     "莉絲蒂": [
