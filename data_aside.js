@@ -5412,6 +5412,102 @@
             }
         }
     },
+     "Velvet": {
+        "asideIcon": "",
+        "totalName": {
+            "zh": "魔女女王佩佩",
+            "ja": "魔女の女王ベルベット",
+            "en": "The Witch Queen, Velvet"
+        },
+        "stars": {
+            "1": {
+                "icon": "",
+                "name": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "desc": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "effects": {
+                    "zh": [
+                        ""
+                    ],
+                    "ja": [
+                        ""
+                    ],
+                    "en": [
+                        ""
+                    ]
+                }
+            },
+            "2": {
+                "icon": "",
+                "name": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "desc": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "effects": {
+                    "zh": [
+                        ""
+                    ],
+                    "ja": [
+                        ""
+                    ],
+                    "en": [
+                        ""
+                    ]
+                }
+            },
+            "3": {
+                "icon": "",
+                "name": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "desc": {
+                    "zh": "",
+                    "ja": "",
+                    "en": ""
+                },
+                "effects": {
+                    "zh": [
+                        ""
+                    ],
+                    "ja": [
+                        ""
+                    ],
+                    "en": [
+                        ""
+                    ]
+                },
+                "globalEffects": {
+                    "zh": [
+                        "全體 %",
+                        "全體 %"
+                    ],
+                    "ja": [
+                        "全体 %",
+                        "全体 %"
+                    ],
+                    "en": [
+                        "All %",
+                        "All %"
+                    ]
+                }
+            }
+        }
+    },
     "Vivi": {
         "asideIcon": "https://i.postimg.cc/mtPtRG0b/Aside-Icon-Vivi.png",
         "totalName": {
