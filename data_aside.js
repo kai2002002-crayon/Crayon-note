@@ -5412,7 +5412,7 @@
             }
         }
     },
-     "Velvet": {
+    "Velvet": {
         "asideIcon": "",
         "totalName": {
             "zh": "魔女女王佩佩",
@@ -5423,86 +5423,116 @@
             "1": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "坐上王座的佩佩",
+                    "ja": "王座に座ったベルベット",
+                    "en": "Velvet on the Throne"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "增加穿載者的最大HP、物理防禦力、魔法防禦力、爆擊抵抗與爆擊傷害抵抗。",
+                    "ja": "着用者の最大HP、物理防御力、魔法防御力、 会心抵抗、会心ダメージ抵抗が増加する。",
+                    "en": "Increases the bearer's Max HP, Physical Defense, Magical Defense, Critical Hit Resistance, and Critical Damage Resistance."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "最大HP增加:6%",
+                        "物理防禦力增加:6%",
+                        "魔法防禦力增加:6%",
+                        "爆擊抵抗增加:6%",
+                        "爆擊傷害抵抗增加:6%"
                     ],
                     "ja": [
-                        ""
+                        "最大HP增加:6%",
+                        "物理防御力增加:6%",
+                        "魔法防御力增加:6%",
+                        "会地抵抗增加:6%",
+                        "会心ダメージ抵抗增加:6%"
                     ],
                     "en": [
-                        ""
+                        "Max HP Increase: 6%",
+                        "Physical DEF Increase: 6%",
+                        "Magical DEF Increase: 6%",
+                        "CRIT Resistance Increase: 6%",
+                        "CRIT DMG Resistance Increase: 6%"
                     ]
                 }
             },
             "2": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "由我守護我自己",
+                    "ja": "自分は自分で守る",
+                    "en": "I Protect Myself"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "受到直接傷害時恢復SP。使用普通技能後，為自身生成護盾，並在一定時間內減少自身受到的傷害量。",
+                    "ja": "直接ダメージを受けるとSPを回復する。 低学年スキル使用後、自身にシールドを生成し、一定時間、被ダメージ量が減少する。",
+                    "en": "When taking Direct Damage, recovers SP.\nAfter using Freshman Skill, generates a Shield for herself and reduces Incoming Damage for a set period of time."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "直接傷害:指狀態異常傷害、反射傷害以外的直接攻擊傷害。",
+                        "SP恢復量:15",
+                        "護盾:最大HP的50%",
+                        "護盾持續時間:6秒",
+                        "受到的傷害量減少:20%",
+                        "受到的傷害量減少持續時間:6秒"
                     ],
                     "ja": [
-                        ""
+                        "直接ダメージ: 状態異常ダメージ、反射ダメージを除く直接攻撃によるダメージを意味する。",
+                        "SP回復量:15",
+                        "シールド: 最大HPの50%",
+                        "シールドの持続時間:6秒",
+                        "被ダメージ減少:20%",
+                        "被ダメージ量減少の持続時間:6秒"
                     ],
                     "en": [
-                        ""
+                        "Direct Damage: Refers to damage caused by Direct Attacks, excluding Status Effect Damage and Damage Reflection.",
+                        "SP Recovery: 15",
+                        "Shield: 50% of Max HP",
+                        "Shield Duration: 6s",
+                        "Incoming DMG Reduction: 20%",
+                        "Incoming DMG Reduction Duration: 6s"
                     ]
                 }
             },
             "3": {
                 "icon": "",
                 "name": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "抓住民心",
+                    "ja": "民心をつかめ",
+                    "en": "Winning the People's Hearts!"
                 },
                 "desc": {
-                    "zh": "",
-                    "ja": "",
-                    "en": ""
+                    "zh": "增加所有友軍的最大HP,並減少所有友軍受到敵人的傷害量。",
+                    "ja": "味方全員の最大HPを増加させ、味方全員の敵からの被ダメージ量を減少させる。",
+                    "en": "Increases all allies Max HP and reduces all allies' Incoming Damage from enemies."
                 },
                 "effects": {
                     "zh": [
-                        ""
+                        "最大HP增加:7.2%",
+                        "受到的傷害量減少:4.5%"
                     ],
                     "ja": [
-                        ""
+                        "最大HP增加:7.2%",
+                        "被ダメージ量減少:4.5%"
                     ],
                     "en": [
-                        ""
+                        "Max HP Increase: 7.2%",
+                        "Incoming DMG Reduction: 4.5%"
                     ]
                 },
                 "globalEffects": {
                     "zh": [
-                        "全體 %",
-                        "全體 %"
+                        "全體物理防禦力 3%",
+                        "全體爆擊傷害抵抗 3%"
                     ],
                     "ja": [
-                        "全体 %",
-                        "全体 %"
+                        "全体物理防御力 3%",
+                        "全体会心ダメージ抵抗 3%"
                     ],
                     "en": [
-                        "All %",
-                        "All %"
+                        "All Physical DEF 3%",
+                        "All CRIT DMG RES 3%"
                     ]
                 }
             }
