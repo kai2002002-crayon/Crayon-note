@@ -348,7 +348,8 @@
         "x乂錫安乂x": "x乂錫安乂x",
         "波朗": "波朗",
         "斯皮奇(女僕)": "斯皮奇(女僕)",
-        "里昂": "里昂"
+        "里昂": "里昂",
+        "歐泊": "歐泊"
     },
     "ja": {
         "app_title": "トリッカル特級クレヨンノート",
@@ -699,7 +700,8 @@
         "x乂錫安乂x": "シオン・ザ・DB",
         "波朗": "ポラン",
         "斯皮奇(女僕)": "スピッキー(メイド)",
-        "里昂": "リオン"
+        "里昂": "リオン",
+        "歐泊": "オパール"
     },
     "en": {
         "app_title": "Trickcal Crayon Notepad",
@@ -1050,7 +1052,8 @@
         "x乂錫安乂x": "xXionx",
         "波朗": "Polan",
         "斯皮奇(女僕)": "Maid Speaki",
-        "里昂": "Lion"
+        "里昂": "Lion",
+        "歐泊": "Opal"
     }
 };
 
@@ -1766,6 +1769,14 @@ const INITIAL_DATA = [
         "job": "肉盾",
         "pathVersion": "V2",
         "releaseDate": "2026-12-03T17:00:00+09:00"
+    },
+    {
+        "name": "歐泊",
+        "personality": "天真",
+        "race": "龍族",
+        "position": "中排",
+        "job": "輔助",
+        "releaseDate": "2026-12-17T17:00:00+09:00"
     }
 ];
 
@@ -1854,7 +1865,8 @@ const CV_MAP = {
     "瑰恩": "南早紀",
     "波朗": "飯田友子",
     "斯皮奇(女僕)": "小坂井祐莉絵",
-    "里昂": "蒼井柚月"
+    "里昂": "蒼井柚月",
+    "歐泊": "久野美咲"
 };
 
 const GRADE_MAP = {
@@ -1942,7 +1954,8 @@ const GRADE_MAP = {
     "瑰恩": "3",
     "波朗": "3",
     "斯皮奇(女僕)": "3",
-    "里昂": "3"
+    "里昂": "3",
+    "歐泊": "3"
 };
 
 const ELDAIN_LIST = [
@@ -3186,7 +3199,8 @@ const SPINE_MAP = {
     "瑰恩": "Guin",
     "波朗": "Polan",
     "斯皮奇(女僕)": "SpeakiMaid",
-    "里昂": "Lion"
+    "里昂": "Lion",
+    "歐泊": "Opal"
 };
 
 const COSTUME_MAP = {
@@ -3560,6 +3574,9 @@ const COSTUME_MAP = {
     "里昂": [
         "Lion",
         "LionSkin3"
+    ],
+    "歐泊": [
+        "Opal"
     ]
 };
 
@@ -3934,6 +3951,9 @@ const SD_COSTUME = {
     "里昂": [
         "Lion",
         "LionSkin3"
+    ],
+    "歐泊": [
+        "Opal"
     ]
 };
 
@@ -4022,5 +4042,6 @@ const MINI_SPINE = {
     "瑰恩": "Mini_Guin",
     "波朗": "Mini_Polan",
     "斯皮奇(女僕)": "Mini_SpeakiMaid",
-    "里昂": "Mini_Lion"
+    "里昂": "Mini_Lion",
+    "歐泊": "Mini_Opal"
 };
