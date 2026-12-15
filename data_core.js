@@ -3072,7 +3072,7 @@ const WORK_URL = {
     "Leets": "https://youtu.be/5FtyGwPgt1Q",
     "Lethe": "https://youtu.be/wOzPL--fJCY",
     "Levi": "https://youtu.be/79nJ7h2hnc0",
-    "Lion": "",
+    "Lion": "https://youtu.be/CWB1WZghiFg",
     "MaestroMK2": "https://youtu.be/IDJxotfwcx8",
     "Mago": "https://youtu.be/S8HF0T-C8gc",
     "Marie": "https://youtu.be/WhHGJSMyc1c",
