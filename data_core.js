@@ -3576,7 +3576,8 @@ const COSTUME_MAP = {
         "LionSkin3"
     ],
     "歐泊": [
-        "Opal"
+        "Opal",
+        "OpalSkin1"
     ]
 };
 
@@ -3953,7 +3954,8 @@ const SD_COSTUME = {
         "LionSkin3"
     ],
     "歐泊": [
-        "Opal"
+        "Opal",
+        "OpalSkin1"
     ]
 };
 
