@@ -3424,6 +3424,7 @@ const COSTUME_MAP = {
     ],
     "洛涅": [
         "Rohne",
+        "RohneSkin1",
         "RohneSkin2"
     ],
     "謝蒂": [
@@ -3802,6 +3803,7 @@ const SD_COSTUME = {
     ],
     "洛涅": [
         "Rohne",
+        "RohneSkin1",
         "RohneSkin2"
     ],
     "謝蒂": [
