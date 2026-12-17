@@ -1776,6 +1776,7 @@ const INITIAL_DATA = [
         "race": "龍族",
         "position": "中排",
         "job": "輔助",
+        "pathVersion": "V4",
         "releaseDate": "2026-12-17T17:00:00+09:00"
     }
 ];
