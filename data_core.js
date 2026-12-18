@@ -3352,7 +3352,8 @@ const COSTUME_MAP = {
     ],
     "奶油": [
         "Butter",
-        "ButterSkin1"
+        "ButterSkin1",
+        "ButterSkin3"
     ],
     "康娜": [
         "Canna",
@@ -3378,7 +3379,8 @@ const COSTUME_MAP = {
     ],
     "芙莉可": [
         "Fricle",
-        "FricleSkin1"
+        "FricleSkin1",
+        "FricleSkin3"
     ],
     "加薇雅": [
         "Gabia",
@@ -3398,7 +3400,8 @@ const COSTUME_MAP = {
         "Kidian",
         "KidianSkin1",
         "KidianSkin2",
-        "KidianSkin3"
+        "KidianSkin3",
+        "KidianSkin4"
     ],
     "柯米": [
         "Kommy",
@@ -3524,7 +3527,8 @@ const COSTUME_MAP = {
         "Erpin",
         "ErpinSkin1",
         "ErpinSkin2",
-        "ErpinSkin3"
+        "ErpinSkin3",
+        "ErpinSkin5"
     ],
     "莉絲蒂": [
         "Risty",
@@ -3560,7 +3564,8 @@ const COSTUME_MAP = {
     ],
     "羅蕾特": [
         "Rollett",
-        "RollettSkin2"
+        "RollettSkin2",
+        "RollettSkin3"
     ],
     "琵拉": [
         "Pira",
@@ -3731,7 +3736,8 @@ const SD_COSTUME = {
     ],
     "奶油": [
         "Butter",
-        "ButterSkin1"
+        "ButterSkin1",
+        "ButterSkin3"
     ],
     "康娜": [
         "Canna",
@@ -3757,7 +3763,8 @@ const SD_COSTUME = {
     ],
     "芙莉可": [
         "Fricle",
-        "FricleSkin1"
+        "FricleSkin1",
+        "FricleSkin3"
     ],
     "加薇雅": [
         "Gabia",
@@ -3777,7 +3784,8 @@ const SD_COSTUME = {
         "Kidian",
         "KidianSkin1",
         "KidianSkin2",
-        "KidianSkin3"
+        "KidianSkin3",
+        "KidianSkin4"
     ],
     "柯米": [
         "Kommy",
@@ -3903,7 +3911,8 @@ const SD_COSTUME = {
         "Erpin",
         "ErpinSkin1",
         "ErpinSkin2",
-        "ErpinSkin3"
+        "ErpinSkin3",
+        "ErpinSkin5"
     ],
     "莉絲蒂": [
         "Risty",
@@ -3939,7 +3948,8 @@ const SD_COSTUME = {
     ],
     "羅蕾特": [
         "Rollett",
-        "RollettSkin2"
+        "RollettSkin2",
+        "RollettSkin3"
     ],
     "琵拉": [
         "Pira",
