@@ -333,8 +333,8 @@ const EVENT_SCHEDULE = [
         eventId: "Playground" 
     },
 	{
-        start: "2026-10-23T12:00:00+09:00",
-        end: "2026-10-25T15:59:59+09:00",
+        start: "2026-12-18T12:00:00+09:00",
+        end: "2026-12-20T15:59:59+09:00",
         eventId: "WWE" 
     },
 	{
