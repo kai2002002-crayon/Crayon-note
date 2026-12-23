@@ -694,6 +694,13 @@ const STORY_DATA = {
             episodes: [
                 { epNumber: "第0節", title: "官方PV", youtubeId: "Rar_TDnvT0k" }
             ]
+        },
+        {
+            id: "event_maid",
+            chapterNumber: "004",
+            name: "為作你的完美女僕努力侍奉！",
+            episodes: [
+            ]
         }
     ]
 };
