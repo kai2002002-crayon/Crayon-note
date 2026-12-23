@@ -169,11 +169,34 @@ const STORY_DATA = {
     // 活動劇情
     event: [
         {
+            id: "event_033",
+            chapterNumber: "033",
+            name: "派對中的祝福與安慰",
+            episodes: [
+                { epNumber: "第0節", title: "官方PV", youtubeId: "yfNK9pRY0M0" },
+                { epNumber: "第1節", title: "派對的序章", youtubeId: "tEVewAwehjI" },
+                { epNumber: "第2節", title: "派對要開始囉！", youtubeId: "AW1gWIaUcsI" },
+                { epNumber: "第3節", title: "派對搞砸了！", youtubeId: "4dFna5MbThI" },
+                { epNumber: "第4節", title: "獻給手作鬧鐘的派對", youtubeId: "yziY0XApMCI" },
+                { epNumber: "第5節", title: "獻給夾爪的派對", youtubeId: "1MNR-luIgTs" },
+                { epNumber: "第6節", title: "獻給麵包老闆王冠的派對", youtubeId: "M4VZajenhtY" },
+                { epNumber: "第7節", title: "獻給妳和我的派對", youtubeId: "ZLakyEe7Yrg" },
+                { epNumber: "第8節", title: "獻給大家的派對", youtubeId: "Vjpv5n2GoBQ" }
+            ]
+        },
+        {
             id: "event_032",
             chapterNumber: "032",
             name: "有罪！英雄審判日！",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "Vg2UGAHjQ9s" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "Vg2UGAHjQ9s" },
+                { epNumber: "第1節", title: "正義的獅子", youtubeId: "aokXELn1btE" },
+                { epNumber: "第2節", title: "飢餓的獅子", youtubeId: "nJXC1O1iSvE" },
+                { epNumber: "第3節", title: "誘惑的的獅子", youtubeId: "eDb4nVdQ6rk" },
+                { epNumber: "第4節", title: "後悔的獅子", youtubeId: "K_tGoB5J31s" },
+                { epNumber: "第5節", title: "決心與獅子", youtubeId: "_cAru6eVV5c" },
+                { epNumber: "第6節", title: "審判的獅子", youtubeId: "3qFxxk7fqdU" },
+                { epNumber: "第7節", title: "寬恕與獅子", youtubeId: "PLcF4moPHZw" }
             ]
         },
         {
@@ -633,7 +656,6 @@ const STORY_DATA = {
                 { epNumber: "第5節", title: "滿月", youtubeId: "bXFgVhzDVjk" },
                 { epNumber: "第6節", title: "堅定心志的月亮", youtubeId: "vn3qbv8Da4k" },
                 { epNumber: "第7節", title: "信仰中的月亮", youtubeId: "Z2DQXJNC3uE" }
-                
             ]
         }
     ],
@@ -644,7 +666,14 @@ const STORY_DATA = {
             chapterNumber: "001",
             name: "任務完成！奇幻冒險團！",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "toI4c7LfUZM" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "toI4c7LfUZM" },
+                { epNumber: "第1節", title: "冒險的起點，永遠都在！", youtubeId: "yc63K0AGTKw" },
+                { epNumber: "第2節", title: "冒險少不了露營！", youtubeId: "Qhg5pY5uNBY" },
+                { epNumber: "第3節", title: "冒險本來就充滿意外！", youtubeId: "-zrxpPLaJS4" },
+                { epNumber: "第4節", title: "冒險的樂趣就在招募隊員！", youtubeId: "t7q7kBCEazE" },
+                { epNumber: "第5節", title: "冒險就是人多才有趣！", youtubeId: "rzBpgj-9w8o" },
+                { epNumber: "第6節", title: "冒險必不可少的地下城探險！", youtubeId: "WyPre1EeVQk" },
+                { epNumber: "第7節", title: "冒險的終點，在所難免！", youtubeId: "wDPnjIZ7vho" }
             ]
         },
         {
