@@ -692,7 +692,10 @@ const STORY_DATA = {
             chapterNumber: "003",
             name: "教團驚喜派對",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "Rar_TDnvT0k" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "Rar_TDnvT0k" },
+                { epNumber: "第1節", title: "秘密的祭司派對", youtubeId: "vlgxqaUKhQs" },
+                { epNumber: "第2節", title: "讓人發抖的祭司派對", youtubeId: "ryNb9alY0qA" },
+                { epNumber: "第3節", title: "教主與祭司派對", youtubeId: "K4MFwU_V3VM" },
             ]
         },
         {
