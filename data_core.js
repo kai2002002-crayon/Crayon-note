@@ -349,7 +349,8 @@
         "波朗": "波朗",
         "斯皮奇(女僕)": "斯皮奇(女僕)",
         "里昂": "里昂",
-        "歐泊": "歐泊"
+        "歐泊": "歐泊",
+        "蘭": "蘭"
     },
     "ja": {
         "app_title": "トリッカル特級クレヨンノート",
@@ -701,7 +702,8 @@
         "波朗": "ポラン",
         "斯皮奇(女僕)": "スピッキー(メイド)",
         "里昂": "リオン",
-        "歐泊": "オパール"
+        "歐泊": "オパール",
+        "蘭": "ラン"
     },
     "en": {
         "app_title": "Trickcal Crayon Notepad",
@@ -1053,7 +1055,8 @@
         "波朗": "Polan",
         "斯皮奇(女僕)": "Maid Speaki",
         "里昂": "Lion",
-        "歐泊": "Opal"
+        "歐泊": "Opal",
+        "蘭": "Ran"
     }
 };
 
@@ -1778,6 +1781,14 @@ const INITIAL_DATA = [
         "job": "輔助",
         "pathVersion": "V4",
         "releaseDate": "2026-12-17T17:00:00+09:00"
+    },
+    {
+        "name": "蘭",
+        "personality": "天真",
+        "race": "獸人",
+        "position": "後排",
+        "job": "輸出",
+	"releaseDate": "2026-12-31T17:00:00+09:00"
     }
 ];
 
@@ -1867,7 +1878,8 @@ const CV_MAP = {
     "波朗": "飯田友子",
     "斯皮奇(女僕)": "小坂井祐莉絵",
     "里昂": "蒼井柚月",
-    "歐泊": "久野美咲"
+    "歐泊": "久野美咲",
+    "蘭": "甲斐田裕子"
 };
 
 const GRADE_MAP = {
@@ -1956,7 +1968,8 @@ const GRADE_MAP = {
     "波朗": "3",
     "斯皮奇(女僕)": "3",
     "里昂": "3",
-    "歐泊": "3"
+    "歐泊": "3",
+    "蘭": "3"
 };
 
 const ELDAIN_LIST = [
@@ -1969,7 +1982,8 @@ const ELDAIN_LIST = [
     "x乂錫安乂x",
     "優米",
     "雷內瓦",
-    "瓊安"
+    "瓊安",
+    "蘭"
 ];
 
 const FOOD_MAP = {
@@ -3214,7 +3228,8 @@ const SPINE_MAP = {
     "波朗": "Polan",
     "斯皮奇(女僕)": "SpeakiMaid",
     "里昂": "Lion",
-    "歐泊": "Opal"
+    "歐泊": "Opal",
+    "蘭": "Ran"
 };
 
 const COSTUME_MAP = {
@@ -3598,6 +3613,9 @@ const COSTUME_MAP = {
     "歐泊": [
         "Opal",
         "OpalSkin1"
+    ],
+    "蘭": [
+        "Ran"
     ]
 };
 
@@ -3982,6 +4000,9 @@ const SD_COSTUME = {
     "歐泊": [
         "Opal",
         "OpalSkin1"
+    ],
+    "蘭": [
+        "Ran"
     ]
 };
 
@@ -4071,5 +4092,6 @@ const MINI_SPINE = {
     "波朗": "Mini_Polan",
     "斯皮奇(女僕)": "Mini_SpeakiMaid",
     "里昂": "Mini_Lion",
-    "歐泊": "Mini_Opal"
+    "歐泊": "Mini_Opal",
+    "蘭": "Mini_Ran"
 };
