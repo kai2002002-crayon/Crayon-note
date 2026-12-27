@@ -10,7 +10,38 @@
     <link rel="icon" href="https://i.postimg.cc/mkfSTq5k/Favicon.png" type="image/png">
     <style>
         /* 🌟 主線季別切換按鈕樣式（不依賴 ./style.css 重新編譯） */
+        /* 🌟 主線季別圖片按鈕樣式 */
         .season-tab-btn {
+            padding: 0;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            outline: none;
+            opacity: 0.55;
+            filter: grayscale(25%);
+            transition: transform 0.2s ease, opacity 0.2s ease, filter 0.2s ease;
+        }
+        .season-tab-btn:hover {
+            opacity: 0.9;
+            filter: grayscale(0%);
+            transform: scale(1.04);
+        }
+        .season-tab-btn.active {
+            opacity: 1;
+            filter: grayscale(0%) drop-shadow(0 0 14px rgba(129, 140, 248, 0.95));
+            transform: scale(1.06);
+        }
+        /* 控制季別圖片尺寸（可依你的圖檔比例微調高度） */
+        .season-tab-img {
+            height: 70px;
+            width: auto;
+            max-width: 100%;
+            object-fit: contain;
+            display: block;
+        }
+        /* 若某季圖片尚未上傳，自動退回顯示文字按鈕 */
+        .season-tab-fallback {
+            display: none;
             padding: 10px 26px;
             border-radius: 12px;
             font-weight: 900;
@@ -18,22 +49,11 @@
             border: 2px solid #475569;
             background-color: rgba(15, 23, 42, 0.85);
             color: #cbd5e1;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-            backdrop-filter: blur(4px);
         }
-        .season-tab-btn:hover {
-            background-color: rgba(30, 41, 59, 0.95);
-            color: #ffffff;
-            border-color: #818cf8;
-        }
-        .season-tab-btn.active {
+        .season-tab-btn.active .season-tab-fallback {
             background-color: #4f46e5;
             color: #ffffff;
             border-color: #a5b4fc;
-            transform: scale(1.05);
-            box-shadow: 0 0 16px rgba(99, 102, 241, 0.65);
         }
     </style>
 </head>
@@ -173,8 +193,9 @@
                 const seasons = [...new Set(rawData.map(s => parseMainChapter(s).season))].sort((a, b) => a - b);
 
                 seasonTabs.innerHTML = seasons.map(s => `
-                    <button id="season-tab-${s}" onclick="selectSeason(${s})" class="season-tab-btn">
-                        ${getSeasonLabel(s)}
+                    <button id="season-tab-${s}" onclick="selectSeason(${s})" class="season-tab-btn" title="${getSeasonLabel(s)}">
+                        <img src="story/Main_S${s}.png" alt="${getSeasonLabel(s)}" class="season-tab-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                        <span class="season-tab-fallback">${getSeasonLabel(s)}</span>
                     </button>
                 `).join('');
                 seasonTabs.classList.remove('hidden');
