@@ -163,11 +163,11 @@ const STORY_DATA = {
                 { epNumber: "第3節", title: "我要學壞了", youtubeId: "NLGrUpjfnyE" },
                 { epNumber: "第4節", title: "催淚課堂", youtubeId: "iwJP2A74Dpc" },
                 { epNumber: "第5節", title: "校鐘響起的傍晚", youtubeId: "q1dtw3o0K4w" },
-                { epNumber: "第6節", title: "秘密輔導教室", youtubeId: "" },
-                { epNumber: "第7節", title: "突破校門", youtubeId: "" },
-                { epNumber: "第8節", title: "奇奇妙妙高中", youtubeId: "" },
-                { epNumber: "第9節", title: "女王變身無罪", youtubeId: "" },
-                { epNumber: "第10節", title: "回學校的路上", youtubeId: "" }
+                { epNumber: "第6節", title: "秘密輔導教室", youtubeId: "_OeWu5lPIwI" },
+                { epNumber: "第7節", title: "突破校門", youtubeId: "bJBwDL4iwoI" },
+                { epNumber: "第8節", title: "奇奇妙妙高中", youtubeId: "3tylvekWNF4" },
+                { epNumber: "第9節", title: "女王變身無罪", youtubeId: "eKaYWZvlqVk" },
+                { epNumber: "第10節", title: "回學校的路上", youtubeId: "YpWgyV3NZk8" }
             ]
         },
         {
@@ -175,9 +175,13 @@ const STORY_DATA = {
             chapterNumber: "S2_001",
             name: "零分共同體",
             episodes: [
-                { epNumber: "第1節", title: "經典課堂時間", youtubeId: "" },
-                { epNumber: "第2節", title: "軟蛇", youtubeId: "" },
-                { epNumber: "第3節", title: "蛇走過的故事", youtubeId: "" },
+                { epNumber: "第1節", title: "經典課堂時間", youtubeId: "JA3e517fG34" },
+                { epNumber: "第2節", title: "軟蛇", youtubeId: "N6bj7JfsIKI" },
+                { epNumber: "第3節", title: "蛇走過的故事", youtubeId: "9rJJ56W3sa4" },
+                { epNumber: "第4節", title: "零分拍檔", youtubeId: "87fpWrC61Jo" },
+                { epNumber: "第5節", title: "才不要不合格", youtubeId: "EomXqr3kXg8" },
+                { epNumber: "第6節", title: "離家出走的心", youtubeId: "0SMhTv6zmuA" },
+                { epNumber: "第7節", title: "才不要假期補課", youtubeId: "2NjESwwMZjs" },
             ]
         },
     ],
