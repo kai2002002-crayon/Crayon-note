@@ -171,7 +171,7 @@ const STORY_DATA = {
             ]
         },
         {
-            id: "main_s1_1",
+            id: "main_s2_1",
             chapterNumber: "S2_001",
             name: "零分共同體",
             episodes: [
