@@ -8,6 +8,34 @@
     <link rel="stylesheet" href="./style.css">
     <link rel="canonical" href="https://crayon-note.vercel.app/story.html" />
     <link rel="icon" href="https://i.postimg.cc/mkfSTq5k/Favicon.png" type="image/png">
+    <style>
+        /* 🌟 主線季別切換按鈕樣式（不依賴 ./style.css 重新編譯） */
+        .season-tab-btn {
+            padding: 10px 26px;
+            border-radius: 12px;
+            font-weight: 900;
+            font-size: 1rem;
+            border: 2px solid #475569;
+            background-color: rgba(15, 23, 42, 0.85);
+            color: #cbd5e1;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(4px);
+        }
+        .season-tab-btn:hover {
+            background-color: rgba(30, 41, 59, 0.95);
+            color: #ffffff;
+            border-color: #818cf8;
+        }
+        .season-tab-btn.active {
+            background-color: #4f46e5;
+            color: #ffffff;
+            border-color: #a5b4fc;
+            transform: scale(1.05);
+            box-shadow: 0 0 16px rgba(99, 102, 241, 0.65);
+        }
+    </style>
 </head>
 <body class="bg-cover bg-center bg-fixed min-h-screen text-slate-800 dark:text-slate-200 p-4 sm:p-8" 
       style="background-image: url('./CG_Schedule_Rim.png');">
@@ -40,6 +68,9 @@
                 <img src="story/Skinstory.png" alt="便服" class="w-[259px] h-[95px] object-contain group-hover:drop-shadow-[0_0_15px_rgba(236,72,153,0.8)] transition-all" onerror="this.style.display='none'">
             </button>
         </div>
+
+        <!-- 🌟 新增：主線季別切換列 (點主線時顯示) -->
+        <div id="season-tabs" class="hidden flex justify-center items-center gap-4 mb-8 flex-wrap"></div>
 
         <!-- 篇章 Banner 列表區 (預設隱藏) -->
         <div id="banner-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10 hidden relative">
@@ -75,64 +106,145 @@
     <!-- 頁面互動邏輯 -->
     <script>
         let currentCategory = ''; 
+        let currentSeason = 1;
+        let currentStoryList = []; // 🌟 儲存目前畫面實際顯示的篇章清單
         let activeStoryIndex = -1;
 
-        // 1. 載入兩大類別 (主線 / 活動) 的 Banners
+        // 輔助函數：數字轉中文季別（1 → 第一季、2 → 第二季）
+        function getSeasonLabel(seasonNum) {
+            const cnNums = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+            return cnNums[seasonNum] ? `第${cnNums[seasonNum]}季` : `第 ${seasonNum} 季`;
+        }
+
+        // 🌟 核心解析函數：由 chapterNumber（或 season 欄位）判斷第幾季、第幾章與圖檔路徑
+        function parseMainChapter(story) {
+            const rawStr = String(story.chapterNumber ?? '').trim();
+            let season = Number(story.season) || 1;
+            let chapterPart = rawStr;
+            let hasSeasonPrefix = false;
+
+            // 支援 "S2_001"、"S2-001"、"2-001"、"2_001"、"S2_SP1" 等帶季別前綴的寫法
+            const match = rawStr.match(/^S?(\d+)[_-](.+)$/i);
+            if (match) {
+                season = parseInt(match[1], 10);
+                chapterPart = match[2];
+                hasSeasonPrefix = true;
+            }
+
+            const isNumber = /^\d+$/.test(chapterPart);
+            const chapterInt = isNumber ? parseInt(chapterPart, 10) : null;
+            const chapterLabel = isNumber ? `第 ${chapterInt} 章` : '番外篇';
+
+            // 圖片檔名：若已帶前綴直接用 Main{chapterNumber}.png；若用 season: 2 + "001" 則自動組 MainS2_001.png
+            let bannerFileName = `Main${rawStr}.png`;
+            if (!hasSeasonPrefix && season > 1) {
+                bannerFileName = `MainS${season}_${rawStr}.png`;
+            }
+
+            return {
+                season,
+                seasonLabel: getSeasonLabel(season),
+                chapterPart,
+                chapterInt,
+                isNumber,
+                chapterLabel,
+                bannerUrl: `story/${bannerFileName}`,
+                placeholderText: bannerFileName.replace('.png', '')
+            };
+        }
+
+        // 1. 載入類別 (主線 / 活動 / 便服)
         function loadStoryCategory(category) {
             currentCategory = category;
-            activeStoryIndex = -1;
             const bannerContainer = document.getElementById('banner-container');
-            const episodeContainer = document.getElementById('episode-container');
-            
-            // 將章節區塊移回 body，避免清空容器時被刪除
-            if (episodeContainer.parentNode === bannerContainer) {
-                document.body.appendChild(episodeContainer);
-            }
-            
-            bannerContainer.innerHTML = ''; 
-            episodeContainer.classList.add('hidden'); 
+            const seasonTabs = document.getElementById('season-tabs');
 
             if (typeof STORY_DATA === 'undefined') {
+                seasonTabs.classList.add('hidden');
                 bannerContainer.innerHTML = '<p class="text-center text-red-400 w-full col-span-full bg-black/50 p-4 rounded-lg">無法載入資料，請檢查 data_story.js 是否正確連結。</p>';
                 bannerContainer.classList.remove('hidden');
                 return;
             }
 
-            const storyData = STORY_DATA[category];
+            const rawData = STORY_DATA[category] || [];
 
-            if (!storyData || storyData.length === 0) {
+            if (category === 'main' && rawData.length > 0) {
+                // 自動掃描主線資料中共有哪幾季
+                const seasons = [...new Set(rawData.map(s => parseMainChapter(s).season))].sort((a, b) => a - b);
+
+                seasonTabs.innerHTML = seasons.map(s => `
+                    <button id="season-tab-${s}" onclick="selectSeason(${s})" class="season-tab-btn">
+                        ${getSeasonLabel(s)}
+                    </button>
+                `).join('');
+                seasonTabs.classList.remove('hidden');
+
+                // 預設開啟第一季（若想一進主線就開最新一季，把 seasons[0] 改為 seasons[seasons.length - 1]）
+                selectSeason(seasons[0]);
+            } else {
+                seasonTabs.classList.add('hidden');
+                currentStoryList = rawData;
+                renderBanners();
+            }
+        }
+
+        // 🌟 切換主線季別
+        function selectSeason(seasonNum) {
+            currentSeason = seasonNum;
+            const rawData = STORY_DATA['main'] || [];
+            currentStoryList = rawData.filter(s => parseMainChapter(s).season === seasonNum);
+
+            document.querySelectorAll('.season-tab-btn').forEach(btn => btn.classList.remove('active'));
+            const activeBtn = document.getElementById(`season-tab-${seasonNum}`);
+            if (activeBtn) activeBtn.classList.add('active');
+
+            renderBanners();
+        }
+
+        // 🌟 渲染目前清單的 Banners
+        function renderBanners() {
+            activeStoryIndex = -1;
+            const bannerContainer = document.getElementById('banner-container');
+            const episodeContainer = document.getElementById('episode-container');
+
+            // 將章節區塊移回 body，避免清空容器時被刪除
+            if (episodeContainer.parentNode === bannerContainer) {
+                document.body.appendChild(episodeContainer);
+            }
+
+            bannerContainer.innerHTML = '';
+            episodeContainer.classList.add('hidden');
+
+            if (!currentStoryList || currentStoryList.length === 0) {
                 bannerContainer.innerHTML = '<p class="text-center text-white w-full col-span-full font-bold text-lg bg-black/50 p-4 rounded-lg backdrop-blur-sm">目前尚無劇情資料</p>';
             } else {
-                storyData.forEach((story, index) => {
-                    // 根據 category 設定不同的檔名前綴
-                    let imgPrefix = '';
-                    if (category === 'main') imgPrefix = 'Main';
-                    else if (category === 'event') imgPrefix = 'Event';
-                    else if (category === 'skin') imgPrefix = 'Skin';
-                    
-                    const bannerUrl = `story/${imgPrefix}${story.chapterNumber}.png`;
-                    
-
-                    // 只保留主線的標籤，便服與活動維持空白
+                currentStoryList.forEach((story, index) => {
+                    let bannerUrl = '';
+                    let placeholderText = '';
                     let displayLabelHTML = '';
-                    if (category === 'main') {
-                        const chapterStr = String(story.chapterNumber);
-                        if (/^\d+$/.test(chapterStr)) {
-                            const chapterInt = parseInt(chapterStr, 10);
-                            displayLabelHTML = `<p class="text-sm text-indigo-600 dark:text-indigo-400 font-bold mb-1">第 ${chapterInt} 章</p>`;
-                        } else {
-                            displayLabelHTML = `<p class="text-sm text-pink-500 dark:text-pink-400 font-bold mb-1">番外篇</p>`;
-                        }
+
+                    if (currentCategory === 'main') {
+                        const info = parseMainChapter(story);
+                        bannerUrl = info.bannerUrl;
+                        placeholderText = info.placeholderText;
+
+                        const labelColor = info.isNumber
+                            ? 'text-indigo-600 dark:text-indigo-400'
+                            : 'text-pink-500 dark:text-pink-400';
+                        displayLabelHTML = `<p class="text-sm ${labelColor} font-bold mb-1">${info.chapterLabel}</p>`;
+                    } else {
+                        const imgPrefix = currentCategory === 'event' ? 'Event' : 'Skin';
+                        bannerUrl = `story/${imgPrefix}${story.chapterNumber}.png`;
+                        placeholderText = `${imgPrefix}${story.chapterNumber}`;
                     }
 
-                    // 🌟 統一便服故事的圖片裁切比例 (比照主線或活動，這裡先預設比照活動使用 600/314 橫幅)
-                    const aspectClass = (category === 'main' || category === 'skin') ? 'aspect-[5/7]' : 'aspect-[600/314]';
-                    const objectFitClass = (category === 'main' || category === 'skin') ? 'object-cover' : 'object-contain';
+                    const aspectClass = (currentCategory === 'main' || currentCategory === 'skin') ? 'aspect-[5/7]' : 'aspect-[600/314]';
+                    const objectFitClass = (currentCategory === 'main' || currentCategory === 'skin') ? 'object-cover' : 'object-contain';
 
                     const bannerHTML = `
                         <div id="banner-card-${index}" onclick="loadEpisodes('${story.id}', ${index})" class="banner-card cursor-pointer group bg-white/95 dark:bg-slate-800/95 backdrop-blur-sm rounded-xl overflow-hidden shadow-lg hover:shadow-2xl hover:ring-2 hover:ring-indigo-400 transition-all hover:-translate-y-1 flex flex-col">
                             <div class="w-full ${aspectClass} bg-slate-900 flex items-center justify-center relative overflow-hidden p-2">
-                                <img src="${bannerUrl}" alt="${story.name}" class="w-full h-full ${objectFitClass} group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://via.placeholder.com/600x314?text=${imgPrefix}${story.chapterNumber}'">
+                                <img src="${bannerUrl}" alt="${story.name}" class="w-full h-full ${objectFitClass} group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://via.placeholder.com/600x314?text=${placeholderText}'">
                             </div>
                             <div class="p-4 text-center flex-grow flex flex-col justify-center relative">
                                 ${displayLabelHTML}
@@ -156,8 +268,7 @@
         // 核心函數：計算並把章節清單安插在「同一列的最尾端」下方
         function placeEpisodeContainer(index) {
             const cols = getColumns();
-            const storyData = STORY_DATA[currentCategory];
-            const totalItems = storyData.length;
+            const totalItems = currentStoryList.length;
 
             let targetIndex = Math.floor(index / cols) * cols + (cols - 1);
             if (targetIndex >= totalItems) {
@@ -179,7 +290,7 @@
             const episodeList = document.getElementById('episode-list');
             const episodeTitle = document.getElementById('episode-title');
             
-            const storyData = STORY_DATA[currentCategory].find(s => s.id === storyId);
+            const storyData = currentStoryList[index] || currentStoryList.find(s => s.id === storyId);
             if (!storyData) return;
 
             document.querySelectorAll('.banner-card').forEach(card => {
@@ -190,16 +301,11 @@
                 activeCard.classList.add('ring-4', 'ring-indigo-500', 'scale-[1.02]');
             }
 
-            // 只保留主線的前綴，便服與活動維持空白
+            // 主線展開時顯示「第X季 第 X 章 - 章節名稱」，便服與活動維持只顯示名稱
             let chapterPrefix = '';
             if (currentCategory === 'main') {
-                const chapterStr = String(storyData.chapterNumber);
-                if (/^\d+$/.test(chapterStr)) {
-                    const chapterInt = parseInt(chapterStr, 10);
-                    chapterPrefix = `第 ${chapterInt} 章 - `;
-                } else {
-                    chapterPrefix = `番外篇 - `;
-                }
+                const info = parseMainChapter(storyData);
+                chapterPrefix = `${info.seasonLabel} ${info.chapterLabel} - `;
             }
             
             episodeTitle.innerText = `${chapterPrefix}${storyData.name}`;
@@ -267,20 +373,16 @@
                 placeEpisodeContainer(activeStoryIndex);
             }
         });
+
         // 5. 進入頁面時自動播放官方 PV
         window.addEventListener('DOMContentLoaded', () => {
-            // 💡 在這裡填入官方預告 PV 的 YouTube ID (例如 v= 後面的那串代碼)
             const officialPvId = "2MMjyU3mmzs"; 
             
             const modal = document.getElementById('video-modal');
             const player = document.getElementById('youtube-player');
             
-            // ⚠️ 瀏覽器限制：現代瀏覽器嚴格禁止「有聲音」的影片自動播放。
-            // 為了確保一進網頁就能自動播，我們必須加上 &mute=1 (靜音)。
-            // 玩家看到畫面後可以自己點擊取消靜音。
             player.src = `https://www.youtube.com/embed/${officialPvId}?autoplay=1&mute=1&rel=0`;
             
-            // 延遲 0.5 秒再顯示，讓背景圖先載入，視覺效果更好
             setTimeout(() => {
                 modal.classList.remove('hidden');
                 setTimeout(() => {
