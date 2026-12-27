@@ -136,7 +136,7 @@ const STORY_DATA = {
                 { epNumber: "第9節", title: "真正的和平", youtubeId: "EHsICkCrSMY" }
             ]
         },
-                {
+        {
             id: "main_s1_sp1",
             chapterNumber: "SP1",
             name: "回顧與祈禱",
@@ -153,7 +153,7 @@ const STORY_DATA = {
                 { epNumber: "第10節", title: "夢中的祈禱：我可愛的命運", youtubeId: "0yPTOSv6Lv0" }
             ]
         },
-                        {
+        {
             id: "main_s1_sp2",
             chapterNumber: "SP2",
             name: "學園鬧翻天",
@@ -162,9 +162,24 @@ const STORY_DATA = {
                 { epNumber: "第2節", title: "表現自然", youtubeId: "3MXVHM1kEnI" },
                 { epNumber: "第3節", title: "我要學壞了", youtubeId: "NLGrUpjfnyE" },
                 { epNumber: "第4節", title: "催淚課堂", youtubeId: "iwJP2A74Dpc" },
-                { epNumber: "第5節", title: "校鐘響起的傍晚", youtubeId: "q1dtw3o0K4w" }
+                { epNumber: "第5節", title: "校鐘響起的傍晚", youtubeId: "q1dtw3o0K4w" },
+                { epNumber: "第6節", title: "秘密輔導教室", youtubeId: "" },
+                { epNumber: "第7節", title: "突破校門", youtubeId: "" },
+                { epNumber: "第8節", title: "奇奇妙妙高中", youtubeId: "" },
+                { epNumber: "第9節", title: "女王變身無罪", youtubeId: "" },
+                { epNumber: "第10節", title: "回學校的路上", youtubeId: "" }
             ]
-        }
+        },
+        {
+            id: "main_s1_1",
+            chapterNumber: "S2_001",
+            name: "零分共同體",
+            episodes: [
+                { epNumber: "第1節", title: "經典課堂時間", youtubeId: "" },
+                { epNumber: "第2節", title: "軟蛇", youtubeId: "" },
+                { epNumber: "第3節", title: "蛇走過的故事", youtubeId: "" },
+            ]
+        },
     ],
     // 活動劇情
     event: [
