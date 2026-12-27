@@ -5894,5 +5894,116 @@
                 }
             }
         }
+    },
+    "Opal": {
+        "asideIcon": "",
+        "totalName": {
+            "zh": "月度龍族",
+            "ja": "今月の竜族",
+            "en": "Dragon of the Month"
+        },
+        "stars": {
+            "1": {
+                "icon": "",
+                "name": {
+                    "zh": "本月優秀龍族",
+                    "ja": "今月の優秀竜族",
+                    "en": "Outstanding Dragon of the Month"
+                },
+                "desc": {
+                    "zh": "增加穿戴者的最大HP、物理防禦力、魔法防禦力、爆擊抵抗與爆擊傷害抵抗。",
+                    "ja": "着用者の最大HP、物理防御力、魔法防御力、 会心抵抗、会心ダメージ抵抗が増加する。",
+                    "en": "Increases the bearer's Max HP, Physical Defense, Magical Defense, Critical Hit Resistance, and Critical Damage Resistance."
+                },
+                "effects": {
+                    "zh": [
+                        "最大HP增加:6%",
+                        "物理防禦力增加:6%",
+                        "魔法防禦力增加:6%",
+                        "爆擊抵抗增加:6%",
+                        "爆擊傷害抵抗增加:6%"
+                    ],
+                    "ja": [
+                        "最大HP增加:6%",
+                        "物理防御力增加:6%",
+                        "魔法防御力增加:6%",
+                        "会心抵抗增加:6%",
+                        "会心ダメージ抵抗增加:6%"
+                    ],
+                    "en": [
+                        "Max HP Increase: 6%",
+                        "Physical DEF Increase: 6%",
+                        "Magical DEF Increase: 6%",
+                        "CRIT Resistance Increase: 6%",
+                        "CRIT DMG Resistance Increase: 6%"
+                    ]
+                }
+            },
+            "2": {
+                "icon": "",
+                "name": {
+                    "zh": "歐泊值得表揚!",
+                    "ja": "オパールを称えます!",
+                    "en": "Great Job, Opal!"
+                },
+                "desc": {
+                    "zh": "回合開始時、高級技能冷卻時間變為秒。強化攻擊改為每2次攻擊發動。",
+                    "ja": "ウェーブ開始時、高学年スキルのクールタイムが静になる。強化攻撃が2回目の攻撃ごとに発動するように\nなる。 ",
+                    "en": "All allied Apostles become immune to Mutate.\nAt the start of a wave, Senior Skill Cooldown is reduced to O seconds. Changes Enhanced Attack to activate on every second attack."
+                },
+                "effects": {
+                    "zh": [
+                        "變形:變成物品並陷入無法行動狀態。"
+                    ],
+                    "ja": [
+                        "変異:物体に変化し、行動不能になる。"
+                    ],
+                    "en": [
+                        "Mutate: Turns into an inanimate object and becomes unable to act."
+                    ]
+                }
+            },
+            "3": {
+                "icon": "",
+                "name": {
+                    "zh": "閃亮的一切",
+                    "ja": "キラキラ輝く全てのもの",
+                    "en": "All That Glitters"
+                },
+                "desc": {
+                    "zh": "增加所有友軍對敵人造成的技能傷害量,並減少所有友軍受到敵人的技能傷害量。",
+                    "ja": "味方全員の敵へのスキルダメージ量を増加させ、味方全員の敵からの被スキルダメージ量を減少させる。",
+                    "en": "Increases all allies' Outgoing Skill Damage to enemies. Reduces all allies' Incoming Skill Damage from enemies."
+                },
+                "effects": {
+                    "zh": [
+                        "技能傷害量增加:17.9%",
+                        "受到的技能傷害量減少:7.7%"
+                    ],
+                    "ja": [
+                        "スキルダメージ量増加:17.9%",
+                        "被スキルダメージ量減少: 7.7%"
+                    ],
+                    "en": [
+                        "Skill DMG Increase: 17,9%",
+                        "Incoming Skill DMG Reduction: 7.7%"
+                    ]
+                },
+                "globalEffects": {
+                    "zh": [
+                        "全體爆擊抵抗 3%",
+                        "全體爆擊傷害抵抗 3%"
+                    ],
+                    "ja": [
+                        "全体会心抵抗 3%",
+                        "全体会心ダメージ抵抗 3%"
+                    ],
+                    "en": [
+                        "All CRIT Resistance 3%",
+                        "All CRIT DMG RES 3%"
+                    ]
+                }
+            }
+        }
     }
 };

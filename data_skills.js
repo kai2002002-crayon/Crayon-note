@@ -8726,5 +8726,116 @@
             }
         },
         "attribute": "物理"
+    },
+    {
+        "name": "歐泊",
+        "skills": {
+            "zh-TW": {
+                "normalAttack": {
+                    "basic": "彈出寶石,對敵人造成物理傷害。 [物理傷害:90%]",
+                    "enhanced": "每3次攻擊會朝敵人擦出寶石,造成物理傷害。寶石撞上敵人後碎裂,碎片會對敵人造成範圍物理傷害。 [物理傷害:150%] [碎片物理傷害:300%]"
+                },
+                "normalSkill": {
+                    "name": "八卦龍",
+                    "desc": "為攻擊力最高的友軍撐起陽傘。增加陽傘周圍友軍與自身的傷害量,並每秒恢復HP。",
+                    "stats": [
+                        "傷害量增加:22%",
+                        "傷害量增加持續時間:10秒",
+                        "持續恢復HP:目標最大HP的8.4%",
+                        "HP恢復持續時間:10秒"
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "歐泊粉",
+                    "desc": "朝前方灑出2次閃亮的寶石粉末。第一次會赋予自身與友軍護盾。第二次會在一定時間內中斷敵人的所有SP恢復,並給予沉默效果。",
+                    "cooldown": "30秒",
+                    "stats": [
+                        "沉默:無法使用任何技能。",
+                        "護盾:最大HP的42%",
+                        "護盾持續時間:6秒",
+                        "SP恢復停止持續時間:6秒",
+                        "沉默持續時間:6秒"
+                    ]
+                },
+                "passiveSkill": {
+                    "desc": "強化攻撃命中時，增加敵人受到的技能傷害量。",
+                    "stats": [
+                        "受到的技能傷害量增加:21%",
+                        "受到的技能傷害量增加持續時間:6秒"
+                    ]
+                }
+            },
+            "ja": {
+                "normalAttack": {
+                    "basic": "宝石を弾き飛ばし、敵に物理ダメージを与える。 [物理ダメージ: 90%]",
+                    "enhanced": "3回目の攻撃ごとに敵に宝石を投げて、物理ダメージを与える。\n敵にぶつかって砕けた宝石の破片は、敵に範囲物理ダメージを与える。 [物理ダメージ: 150%] [破片の物理ダメージ: 300%]"
+                },
+                "normalSkill": {
+                    "name": "噂好きのドラゴン",
+                    "desc": "攻撃力が最も高い味方に日傘を差しかける。日傘の周囲にいる味方と自身のダメージ量を増加させ、1秒ごとにHPを回復させる。",
+                    "stats": [
+                        "ダメージ量増加: 22%",
+                        "ダメージ量増加の持続時間: 10秒",
+                        "持続HP回復: 対象の最大HPの8.4%",
+                        "HP回復の持続時間: 10秒"
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "オパールパウダー",
+                    "desc": "きらめく宝石の粉を前方へ2回振りまく。1回目の粉は自身と味方にシールドを付与する。2回目の粉は一定時間敵のSP回復を全て中断させ、沈黙を付与する。",
+                    "cooldown": "30秒",
+                    "stats": [
+                        "沈黙: 全てのスキルが使用できなくなる。",
+                        "シールド: 最大HPの42%",
+                        "シールドの持続時間: 6秒",
+                        "SP回復中断の持続時間: 6秒",
+                        "沈黙の持続時間: 6秒"
+                    ]
+                },
+                "passiveSkill": {
+                    "desc": "強化攻撃命中時、敵の被スキルダメージ量を増加させる。",
+                    "stats": [
+                        "被スキルダメージ量増加: 21%",
+                        "被スキルダメージ量増加の持続時間: 6秒"
+                    ]
+                }
+            },
+            "en": {
+                "normalAttack": {
+                    "basic": "Flings a gem, dealing Physical Damage to the enemy. [Physical DMG:90%]",
+                    "enhanced": "Every third attack, she throws a gem at the enemy, dealing Physical Damage. The gem shatters upon hitting the enemy, and the fragments deal AoE Physical Damage to enemies. [Physical DMG: 150%] [Fragment Physical DMG: 300%]"
+                },
+                "normalSkill": {
+                    "name": "Gossip Dragon",
+                    "desc": "Holds a parasol over the ally with the highest Attack. Increases Damage for herself and allies near her parasol, recovering HP every second.",
+                    "stats": [
+                        "DMG Increase: 22%",
+                        "DMG Increase Duration: 10s",
+                        "Continuous HP Recovery: 8.4% of the target's Max HP",
+                        "HP Recovery Duration: 10s"
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "Opal Powder",
+                    "desc": "Sprinkles sparkling gem powder ahead twice. The first sprinkling grants a Shield to herself and her allies. The second prevents enemies from recovering SP for a set period of time and inflicts Silence.",
+                    "cooldown": "30s",
+                    "stats": [
+                        "Silence: Unable to use any skills.",
+                        "Shield: 42% of Max HP",
+                        "Shield Duration: 6s",
+                        "SP Recovery Halt Duration: 6s",
+                        "Silence Duration: 6s"
+                    ]
+                },
+                "passiveSkill": {
+                    "desc": "When Enhanced Attack hits, increases the enemy's Incoming Skill Damage.",
+                    "stats": [
+                        "Incoming Skill DMG Increase: 21%",
+                        "Incoming Skill DMG Increase Duration: 6s"
+                    ]
+                }
+            }
+        },
+        "attribute": ""
     }
 ];
