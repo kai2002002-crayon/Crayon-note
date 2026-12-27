@@ -181,7 +181,7 @@ const STORY_DATA = {
                 { epNumber: "第4節", title: "零分拍檔", youtubeId: "87fpWrC61Jo" },
                 { epNumber: "第5節", title: "才不要不合格", youtubeId: "EomXqr3kXg8" },
                 { epNumber: "第6節", title: "離家出走的心", youtubeId: "0SMhTv6zmuA" },
-                { epNumber: "第7節", title: "才不要假期補課", youtubeId: "2NjESwwMZjs" },
+                { epNumber: "第7節", title: "才不要假期補課", youtubeId: "2NjESwwMZjs" }
             ]
         },
     ],
@@ -703,7 +703,7 @@ const STORY_DATA = {
                 { epNumber: "第0節", title: "官方PV", youtubeId: "I79abNBywN4" },
                 { epNumber: "第1節", title: "兔兔，大作戰！", youtubeId: "Tb4TJ3B3NYg" },
                 { epNumber: "第2節", title: "兔兔，蛋包飯！", youtubeId: "snYJeTKmsBY" },
-                { epNumber: "第3節", title: "兔兔，Happy！", youtubeId: "hoycHaW5U5U" },
+                { epNumber: "第3節", title: "兔兔，Happy！", youtubeId: "hoycHaW5U5U" }
             ]
         },
         {
@@ -714,7 +714,7 @@ const STORY_DATA = {
                 { epNumber: "第0節", title: "官方PV", youtubeId: "Rar_TDnvT0k" },
                 { epNumber: "第1節", title: "秘密的祭司派對", youtubeId: "vlgxqaUKhQs" },
                 { epNumber: "第2節", title: "讓人發抖的祭司派對", youtubeId: "ryNb9alY0qA" },
-                { epNumber: "第3節", title: "教主與祭司派對", youtubeId: "K4MFwU_V3VM" },
+                { epNumber: "第3節", title: "教主與祭司派對", youtubeId: "K4MFwU_V3VM" }
             ]
         },
         {
@@ -723,6 +723,9 @@ const STORY_DATA = {
             name: "為作你的完美女僕努力侍奉！",
             episodes: [
                 { epNumber: "第0節", title: "官方PV", youtubeId: "F4u13MC-HM8" }
+                { epNumber: "第1節", title: "新人女僕指南", youtubeId: "eCJ9FQVlgT0" },
+                { epNumber: "第2節", title: "闖禍精女僕指南", youtubeId: "anXewuaO2l4" },
+                { epNumber: "第3節", title: "完美女僕指南", youtubeId: "FlkCRnR-GKg" }
             ]
         }
     ]
