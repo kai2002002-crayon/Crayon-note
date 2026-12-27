@@ -3615,7 +3615,8 @@ const COSTUME_MAP = {
         "OpalSkin1"
     ],
     "蘭": [
-        "Ran"
+        "Ran",
+		"RanSkin1"
     ]
 };
 
@@ -4002,7 +4003,8 @@ const SD_COSTUME = {
         "OpalSkin1"
     ],
     "蘭": [
-        "Ran"
+        "Ran",
+		"RanSkin1"
     ]
 };
 
