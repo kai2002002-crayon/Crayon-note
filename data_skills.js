@@ -8733,7 +8733,7 @@
             "zh-TW": {
                 "normalAttack": {
                     "basic": "彈出寶石,對敵人造成物理傷害。 [物理傷害:90%]",
-                    "enhanced": "每3次攻擊會朝敵人擦出寶石,造成物理傷害。寶石撞上敵人後碎裂,碎片會對敵人造成範圍物理傷害。 [物理傷害:150%] [碎片物理傷害:300%]"
+                    "enhanced": "每3次攻擊會朝敵人擦出寶石,造成物理傷害。寶石撞上敵人後碎裂,碎片會對敵人造成範圍物理傷害。 [物理傷害:150%][碎片物理傷害:300%]"
                 },
                 "normalSkill": {
                     "name": "八卦龍",
@@ -8768,7 +8768,7 @@
             "ja": {
                 "normalAttack": {
                     "basic": "宝石を弾き飛ばし、敵に物理ダメージを与える。 [物理ダメージ: 90%]",
-                    "enhanced": "3回目の攻撃ごとに敵に宝石を投げて、物理ダメージを与える。\n敵にぶつかって砕けた宝石の破片は、敵に範囲物理ダメージを与える。 [物理ダメージ: 150%] [破片の物理ダメージ: 300%]"
+                    "enhanced": "3回目の攻撃ごとに敵に宝石を投げて、物理ダメージを与える。敵にぶつかって砕けた宝石の破片は、敵に範囲物理ダメージを与える。 [物理ダメージ: 150%][破片の物理ダメージ: 300%]"
                 },
                 "normalSkill": {
                     "name": "噂好きのドラゴン",
@@ -8803,7 +8803,7 @@
             "en": {
                 "normalAttack": {
                     "basic": "Flings a gem, dealing Physical Damage to the enemy. [Physical DMG:90%]",
-                    "enhanced": "Every third attack, she throws a gem at the enemy, dealing Physical Damage. The gem shatters upon hitting the enemy, and the fragments deal AoE Physical Damage to enemies. [Physical DMG: 150%] [Fragment Physical DMG: 300%]"
+                    "enhanced": "Every third attack, she throws a gem at the enemy, dealing Physical Damage. The gem shatters upon hitting the enemy, and the fragments deal AoE Physical Damage to enemies. [Physical DMG: 150%][Fragment Physical DMG: 300%]"
                 },
                 "normalSkill": {
                     "name": "Gossip Dragon",
@@ -8836,6 +8836,6 @@
                 }
             }
         },
-        "attribute": ""
+        "attribute": "物理"
     }
 ];
