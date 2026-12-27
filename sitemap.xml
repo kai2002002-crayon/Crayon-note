@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://crayon-note.vercel.app/</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
@@ -345,6 +345,14 @@
     <url>
         <!--85 里昂 -->
         <loc>https://crayon-note.vercel.app/char_detail.html?char=%E9%87%8C%E6%98%82</loc>
+    </url>
+    <url>
+        <!--86 歐泊 -->
+        <loc>https://crayon-note.vercel.app/char_detail.html?char=%E6%AD%90%E6%B3%8A</loc>
+    </url>
+    <url>
+        <!--87 蘭 -->
+        <loc>https://crayon-note.vercel.app/char_detail.html?char=%E8%98%AD</loc>
     </url>
     <url>
         <loc>https://crayon-note.vercel.app/apostle_viewer.html</loc>
