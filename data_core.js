@@ -3109,6 +3109,7 @@ const WORK_URL = {
     "Momo": "https://youtu.be/0sjEHtYM_Cg",
     "Naia": "https://youtu.be/CVmOFWk-Mkk",
     "Ner": "https://youtu.be/yDeHfWHSUt8",
+	"Opal": "https://youtu.be/j8txCQM_uPU",
     "Picora": "https://youtu.be/rd9O8naEQZ8",
     "Pira": "https://youtu.be/HoF-S_d-7fI",
     "Polan": "https://youtu.be/vzxpndqosBE",
