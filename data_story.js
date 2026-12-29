@@ -192,7 +192,7 @@ const STORY_DATA = {
             chapterNumber: "034",
             name: "記憶中漂泊的旅者",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "M31PeU0FfUg" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "ggb9E8RfA_A" }
             ]
         },
         {
