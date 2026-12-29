@@ -267,7 +267,9 @@ const REWARD_ICON = {
     "睡眠眼罩": { ja: "睡眠アイマスク", url: "https://i.postimg.cc/2S2CzzfL/Icon-Made-Low20.png" },
     "銅湯匙": { ja: "銅の匙", url: "https://i.postimg.cc/fRBMwwh0/Icon-Made-Low21.png" },
     "尖銳的針": { ja: "尖った針", url: "https://i.postimg.cc/mg8TbbGH/Icon-Made-Low25.png" },
-    "可彎曲金屬": { ja: "曲がったもの", url: "https://i.postimg.cc/Bnqq9jRZ/Icon-Furn-Made-Low1.png" }
+    "可彎曲金屬": { ja: "曲がったもの", url: "https://i.postimg.cc/Bnqq9jRZ/Icon-Furn-Made-Low1.png" },
+	"抽卡券碎片": { ja: "カードガチャチケットの欠片", url: "https://i.postimg.cc/rp3Rnxwp/Icon-Made-Low26.png" },
+	"使者招募券碎片": { ja: "使徒募集チケットの欠片", url: "https://i.postimg.cc/7LdJs0ZZ/Icon-Made-Low27.png" }
 };
 
 // ------------------------------------------
