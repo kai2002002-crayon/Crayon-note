@@ -190,7 +190,7 @@ const STORY_DATA = {
         {
             id: "event_034",
             chapterNumber: "034",
-            name: "狼，記憶枷鎖的見證者",
+            name: "記憶中漂泊的旅者",
             episodes: [
                 { epNumber: "第0節", title: "官方PV", youtubeId: "M31PeU0FfUg" }
             ]
@@ -730,7 +730,7 @@ const STORY_DATA = {
             chapterNumber: "004",
             name: "為作你的完美女僕努力侍奉！",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "F4u13MC-HM8" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "F4u13MC-HM8" },
                 { epNumber: "第1節", title: "新人女僕指南", youtubeId: "eCJ9FQVlgT0" },
                 { epNumber: "第2節", title: "闖禍精女僕指南", youtubeId: "anXewuaO2l4" },
                 { epNumber: "第3節", title: "完美女僕指南", youtubeId: "FlkCRnR-GKg" }
