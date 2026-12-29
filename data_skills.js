@@ -8837,5 +8837,92 @@
             }
         },
         "attribute": "物理"
+    },
+     {
+        "name": "蘭",
+        "attribute": "魔法",
+        "skills": {
+            "zh-TW": {
+                "normalAttack": {
+                    "basic": " []",
+                    "enhanced": " []"
+                },
+                "normalSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ],
+                    "cooldown": "秒"
+                },
+                "passiveSkill": {
+                    "desc": "",
+                    "stats": [
+                        "秒"
+                    ]
+                }
+            },
+            "ja": {
+                "normalAttack": {
+                    "basic": " []",
+                    "enhanced": " []"
+                },
+                "normalSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ],
+                    "cooldown": "秒"
+                },
+                "passiveSkill": {
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ]
+                }
+            },
+            "en": {
+                "normalAttack": {
+                    "basic": " []",
+                    "enhanced": " []"
+                },
+                "normalSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ]
+                },
+                "ultimateSkill": {
+                    "name": "",
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ],
+                    "cooldown": "s"
+                },
+                "passiveSkill": {
+                    "desc": "",
+                    "stats": [
+                        ""
+                    ]
+                }
+            }
+        }
     }
 ];
