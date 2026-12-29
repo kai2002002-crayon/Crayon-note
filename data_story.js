@@ -219,7 +219,7 @@ const STORY_DATA = {
                 { epNumber: "第0節", title: "官方PV", youtubeId: "Vg2UGAHjQ9s" },
                 { epNumber: "第1節", title: "正義的獅子", youtubeId: "aokXELn1btE" },
                 { epNumber: "第2節", title: "飢餓的獅子", youtubeId: "nJXC1O1iSvE" },
-                { epNumber: "第3節", title: "誘惑的的獅子", youtubeId: "eDb4nVdQ6rk" },
+                { epNumber: "第3節", title: "誘惑的獅子", youtubeId: "eDb4nVdQ6rk" },
                 { epNumber: "第4節", title: "後悔的獅子", youtubeId: "K_tGoB5J31s" },
                 { epNumber: "第5節", title: "決心與獅子", youtubeId: "_cAru6eVV5c" },
                 { epNumber: "第6節", title: "審判的獅子", youtubeId: "3qFxxk7fqdU" },
@@ -268,7 +268,7 @@ const STORY_DATA = {
                 { epNumber: "第4節", title: "憂鬱的冒險", youtubeId: "B7o4EYAGUX0" },
                 { epNumber: "第5節", title: "半露營冒險", youtubeId: "yjdim9ki9a4" },
                 { epNumber: "第6節", title: "問題滿滿的冒險", youtubeId: "fVldW7pIgBA" },
-                { epNumber: "第7節", title: "友情中的冒險    ", youtubeId: "jIIHKMn-d-s" }
+                { epNumber: "第7節", title: "友情中的冒險", youtubeId: "jIIHKMn-d-s" }
             ]
         },
         {
@@ -572,7 +572,7 @@ const STORY_DATA = {
                 { epNumber: "第3節", title: "藍玫瑰的成長", youtubeId: "PHuDybKBPpk" },
                 { epNumber: "第4節", title: "藍玫瑰與機會", youtubeId: "qbOdFhbfmRM" },
                 { epNumber: "第5節", title: "藍玫瑰與競爭", youtubeId: "QGc-xRqakMs" },
-                { epNumber: "第6節", title: "藍玟瑰與覺醒", youtubeId: "IumuBP6hy1o" },
+                { epNumber: "第6節", title: "藍玫瑰與覺醒", youtubeId: "IumuBP6hy1o" },
                 { epNumber: "第7節", title: "藍玫瑰與真心", youtubeId: "APYdwcuc0P8" }
             ]
         },
