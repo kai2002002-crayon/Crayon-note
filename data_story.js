@@ -188,6 +188,14 @@ const STORY_DATA = {
     // 活動劇情
     event: [
         {
+            id: "event_034",
+            chapterNumber: "034",
+            name: "狼，記憶枷鎖的見證者",
+            episodes: [
+                { epNumber: "第0節", title: "官方PV", youtubeId: "M31PeU0FfUg" }
+            ]
+        },
+        {
             id: "event_033",
             chapterNumber: "033",
             name: "派對中的祝福與安慰",
