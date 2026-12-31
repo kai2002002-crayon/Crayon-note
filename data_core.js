@@ -1788,7 +1788,8 @@ const INITIAL_DATA = [
         "race": "獸人",
         "position": "後排",
         "job": "輸出",
-	"releaseDate": "2026-12-31T17:00:00+09:00"
+		"pathVersion": "V3",
+		"releaseDate": "2026-12-31T17:00:00+09:00"
     }
 ];
 
