@@ -3307,7 +3307,8 @@ const COSTUME_MAP = {
     ],
     "傑德": [
         "Jade",
-        "JadeSkin1"
+        "JadeSkin1",
+		"JadeSkin2"
     ],
     "莉茲": [
         "Leets",
@@ -3696,7 +3697,8 @@ const SD_COSTUME = {
     ],
     "傑德": [
         "Jade",
-        "JadeSkin1"
+        "JadeSkin1",
+		"JadeSkin2"
     ],
     "莉茲": [
         "Leets",
