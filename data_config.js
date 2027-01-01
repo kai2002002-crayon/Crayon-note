@@ -361,9 +361,9 @@ const CARD_SCHEDULE = [
         type: "Rune"
     },
 	{
-        start: "2026-12-17T17:00:00+09:00",
-        end: "2026-12-31T10:59:59+09:00",
-        id: "Artifact123",
-        type: "Artifact"
+        start: "2026-12-31T17:00:00+09:00",
+        end: "2026-01-28T10:59:59+09:00",
+        id: "Rune54",
+        type: "Rune"
     },
 ];
