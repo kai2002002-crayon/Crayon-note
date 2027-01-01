@@ -348,7 +348,14 @@ const STORY_DATA = {
             chapterNumber: "023",
             name: "奇奇妙妙羅蕾特連結",
             episodes: [
-                { epNumber: "第0節", title: "官方PV", youtubeId: "1Ys1SATOJwE" }
+                { epNumber: "第0節", title: "官方PV", youtubeId: "1Ys1SATOJwE" },
+                { epNumber: "第1節", title: "惡夢中的馬戲團", youtubeId: "WOqH3FXiZdA" },
+                { epNumber: "第2節", title: "剪裁的馬戲團    ", youtubeId: "7Uk3cjr5i90h" },
+                { epNumber: "第3節", title: "閒聊中的馬戲團", youtubeId: "HriLjWOh1Wg" },
+                { epNumber: "第4節", title: "沒有反轉的馬戲團", youtubeId: "IVQzC79WjRI" },
+                { epNumber: "第5節", title: "木偶馬戲團", youtubeId: "xPef3f9342A" },
+                { epNumber: "第6節", title: "月光下的馬戲團", youtubeId: "rQ3SJsNjhVM" },
+                { epNumber: "第7節", title: "世界中的馬戲團", youtubeId: "vbMS01-3RYg" }
             ]
         },
         {
